@@ -1861,7 +1861,7 @@ END:VCALENDAR`;
 let ORD = null, ORD_P = null;
 function loadOrd() {
   if (ORD) return Promise.resolve(ORD);
-  if (!ORD_P) ORD_P = fetch('data/ordenanzas.json?v=1').then(r => r.json()).then(j => (ORD = j.textos)).catch(() => { ORD_P = null; return {}; });
+  if (!ORD_P) ORD_P = fetch('data/ordenanzas.json?v=2').then(r => r.json()).then(j => (ORD = j.textos)).catch(() => { ORD_P = null; return {}; });
   return ORD_P;
 }
 function normKey(s) {
