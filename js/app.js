@@ -318,10 +318,11 @@ function route() {
   }
   if (view === 'fichas') { if (q.get('q')) $('#fSearch').value = q.get('q'); renderCards(); }
   if (view === 'ficha') renderFicha(a);
+  if (view === 'normativa' && a) openReader('Ordenanza ' + a.replace('-', '/'), true); else closeReader(true);
   if (view === 'itinerarios') renderItinerarios();
   if (view === 'calendario') renderCalendario();
   const pv = $('#v-posta .pf-bg'); if (pv) { if (view === 'posta') pv.play().catch(() => {}); else pv.pause(); }
-  if (view !== 'ficha' || !a) window.scrollTo(0, 0);
+  if ((view !== 'ficha' && view !== 'normativa') || !a) window.scrollTo(0, 0);
 }
 
 /* ------------ inicio ------------ */
@@ -445,6 +446,7 @@ function renderFicha(id) {
     ${b.fund ? `<h3>Fundamento del valor patrimonial (texto del registro)</h3><p>${esc(b.fund)}</p>` : ''}
     ${b.obs ? `<h3>Observaciones</h3><p>${esc(b.obs)}</p>` : ''}
     ${b.corr ? `<div class="box warn"><b>Corrección de cita.</b> ${esc(b.corr)}</div>` : ''}
+    ${normKey(b.norma) ? `<details class="ordtxt" id="ordBox" data-k="${esc(normKey(b.norma))}" data-art="${esc(b.art)}"><summary><span>📜 Leer el texto completo de la ${esc(normKey(b.norma))}</span><small class="muted no-print">tal como fue sancionada por el H.C.D.</small></summary><div class="ordbody"><p class="muted">Cargando texto…</p></div></details>` : ''}
     ${b.fuentes.length ? `<h3>Fuentes consultadas</h3><ol class="src">${b.fuentes.map(f => `<li>${f.u ? `<a href="${esc(f.u)}" target="_blank" rel="noopener">${esc(f.t)}</a>` : esc(f.t)}</li>`).join('')}</ol>` : ''}
   </div><aside>
     <h3>Localización</h3>
@@ -458,6 +460,8 @@ function renderFicha(id) {
     <dl class="dl">${row('Norma de origen', esc(b.norma))}${row('Artículo / inciso', esc(b.art))}${row('Año', esc(b.anio))}${row('Figura de origen', esc(b.fig))}${row('Estado registral', esc(b.estado))}${row('Expediente', esc(b.exp), 1)}${row('Dictamen CMAPCSAG', esc(b.dict))}${row('Régimen', esc(b.reg))}</dl>
   </aside></div>`;
   const shBtn = $('#shareFichaBtn', el); if (shBtn) shBtn.onclick = () => shareFicha(b);
+  const ob = $('#ordBox', el);
+  if (ob) ob.addEventListener('toggle', () => { if (ob.open && !ob.dataset.done) { ob.dataset.done = 1; fillOrdBox(ob); } });
   $$('.gal figure', el).forEach(f => f.onclick = () => lightbox(f.dataset.src, f.dataset.cap));
   if (MINI) { MINI.remove(); MINI = null; }
   if (G.g) {
@@ -1853,14 +1857,101 @@ END:VCALENDAR`;
 }
 
 
+/* ------------ textos completos de ordenanzas ------------ */
+let ORD = null, ORD_P = null;
+function loadOrd() {
+  if (ORD) return Promise.resolve(ORD);
+  if (!ORD_P) ORD_P = fetch('data/ordenanzas.json?v=1').then(r => r.json()).then(j => (ORD = j.textos)).catch(() => { ORD_P = null; return {}; });
+  return ORD_P;
+}
+function normKey(s) {
+  const m = String(s || '').match(/(?:Ord(?:enanza)?\.?\s*(?:N[º°o]\.?\s*)?)(\d{1,4})\s*\/\s*(\d{2,4})/i);
+  return m ? `Ordenanza ${+m[1]}/${m[2].slice(-2)}` : null;
+}
+const normSlug = k => String(k).replace(/^Ordenanza /, '').replace('/', '-');
+const marcoOf = k => (DATA.marco || []).find(m => m.norma === k);
+function ordHTML(t, art, q) {
+  const artN = (String(art || '').match(/\d+/) || [])[0];
+  const rq = q ? new RegExp('(' + q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'gi') : null;
+  return t.split(/\n{2,}/).map(p => {
+    let h = esc(p.trim());
+    if (rq) h = h.replace(rq, '<mark>$1</mark>');
+    if (/^(VISTO|Visto|CONSIDERANDO|Considerando|ORDENANZA\s*$|Ordenanza\s*$)\s*:?/.test(p) && p.length < 40) return `<h4>${h}</h4>`;
+    const am = p.match(/^(ART[IÍ]CULO|Art[ií]culo|Art\.)\s*(\d+)/);
+    if (am) {
+      h = h.replace(/^((?:ART[IÍ]CULO|Art[ií]culo|Art\.)\s*\d+\s*[º°o]?\s*[:.\-–]*)/, '<b class="an">$1</b>');
+      return `<p class="art${artN && am[2] === artN ? ' hl' : ''}" id="art-${am[2]}">${h}</p>`;
+    }
+    if (/^(San Andr[ée]s de Giles,|ORDENANZA\s+N|Ordenanza\s+N)/.test(p) && p.length < 90) return `<p class="ohead">${h}</p>`;
+    if (/^(Dada|DADA)\b/.test(p)) return `<p class="dada">${h}</p>`;
+    if (/^[a-zñ]\s?\)/.test(p) || /^\d+[.)º°]\s/.test(p)) return `<p class="inc">${h}</p>`;
+    return `<p>${h}</p>`;
+  }).join('');
+}
+function missingOrd(k) {
+  return `<div class="box warn"><b>Texto aún no digitalizado.</b> La Comisión todavía no cargó la copia digital de la ${esc(k)}. Si tenés una copia, podés acercarla a la Comisión Municipal de Patrimonio para completar el registro.</div>`;
+}
+function fillOrdBox(box) {
+  const k = box.dataset.k, body = $('.ordbody', box);
+  loadOrd().then(O => {
+    const o = O[k];
+    if (!o) { body.innerHTML = missingOrd(k); return; }
+    const m = marcoOf(k);
+    body.innerHTML = `<div class="ordbar no-print">${m && m.fecha ? `<small class="muted">Sanción: ${esc(String(m.fecha).replace(/ \(.*/, ''))}</small>` : ''}
+      <span><button class="btn small" data-act="full">Pantalla completa</button>${o.pdf ? ` <a class="btn small" href="${o.pdf}" target="_blank" rel="noopener">PDF original</a>` : ''}</span></div>
+      ${box.dataset.art ? `<p class="muted small no-print">El artículo que alcanza a este bien (${esc(box.dataset.art)}) aparece resaltado.</p>` : ''}
+      <article class="ordtext">${ordHTML(o.t, box.dataset.art)}</article><p class="osrc muted">${esc(o.src)}</p>`;
+    $('[data-act=full]', body).onclick = () => { location.hash = '#/normativa/' + normSlug(k); };
+    const hl = $('.ordtext .hl', body); if (hl) setTimeout(() => hl.scrollIntoView({ block: 'nearest', behavior: 'smooth' }), 60);
+  });
+}
+function openReader(k, fromRoute) {
+  closeReader(true);
+  const d = document.createElement('div'); d.className = 'reader'; d.id = 'reader';
+  d.innerHTML = `<div class="rd-panel" role="dialog" aria-modal="true" aria-label="${esc(k)}"><header class="rd-head">
+    <div><p class="kicker">Texto completo</p><h2>${esc(k)}</h2><p class="muted rd-meta"></p></div>
+    <button class="icon-btn" data-act="x" title="Cerrar (Esc)">✕</button></header>
+    <div class="rd-tools"><input type="search" placeholder="Buscar en el texto…" aria-label="Buscar en el texto">
+    <span class="rd-count muted"></span><span class="rd-act"></span></div>
+    <div class="rd-body"><p class="muted">Cargando texto…</p></div></div>`;
+  document.body.appendChild(d); document.body.classList.add('reading');
+  const close = () => { closeReader(); if (parseHash().r === 'normativa' && parseHash().a) history.replaceState(null, '', '#/normativa'); };
+  d.addEventListener('click', e => { if (e.target === d || e.target.dataset.act === 'x') close(); });
+  d._key = e => { if (e.key === 'Escape') close(); };
+  document.addEventListener('keydown', d._key);
+  const m = marcoOf(k);
+  if (m) $('.rd-meta', d).textContent = [String(m.fecha || m.anio || '').replace(/ \(.*/, ''), m.caracter, m.objeto].filter(Boolean).join(' · ');
+  const asientos = BIENES.filter(b => normKey(b.norma) === k);
+  loadOrd().then(O => {
+    const o = O[k], body = $('.rd-body', d);
+    if (!o) { body.innerHTML = missingOrd(k); $('.rd-tools', d).style.display = 'none'; return; }
+    $('.rd-act', d).innerHTML = `${o.pdf ? `<a class="btn small" href="${o.pdf}" target="_blank" rel="noopener">PDF original</a>` : ''} <button class="btn small" data-act="cp">Copiar enlace</button> <button class="btn small" data-act="pr">Imprimir</button>`;
+    const draw = q => {
+      body.innerHTML = `<article class="ordtext">${ordHTML(o.t, '', q)}</article><p class="osrc muted">${esc(o.src)}</p>
+      ${asientos.length ? `<div class="rd-bienes"><h4>Bienes del Registro alcanzados (${asientos.length})</h4><ul>${asientos.map(b => `<li><a href="#/ficha/${b.id}">${b.sin ? 'S/O' : 'Nº ' + b.id} · ${esc(b.n)}</a> <small class="muted">${esc(b.art)}</small></li>`).join('')}</ul></div>` : ''}`;
+      const n = $$('mark', body).length; $('.rd-count', d).textContent = q ? (n ? n + ' coincidencia' + (n > 1 ? 's' : '') : 'sin coincidencias') : '';
+      const f = $('mark', body); if (f) f.scrollIntoView({ block: 'center' });
+    };
+    draw('');
+    let tm; $('.rd-tools input', d).oninput = e => { clearTimeout(tm); tm = setTimeout(() => draw(e.target.value.trim().length > 1 ? e.target.value.trim() : ''), 200); };
+    $('[data-act=pr]', d).onclick = () => window.print();
+    $('[data-act=cp]', d).onclick = e => { const u = location.origin + location.pathname + '#/normativa/' + normSlug(k); (navigator.clipboard ? navigator.clipboard.writeText(u) : Promise.reject()).then(() => e.target.textContent = 'Enlace copiado', () => prompt('Copiá el enlace:', u)); };
+  });
+}
+function closeReader() {
+  const d = $('#reader'); if (!d) return;
+  document.removeEventListener('keydown', d._key); d.remove(); document.body.classList.remove('reading');
+}
+
 /* ------------ normativa ------------ */
 function renderNormativa() {
-  const cnt = {}; BIENES.filter(b => !b.sin).forEach(b => cnt[b.norma] = (cnt[b.norma] || 0) + 1);
+  const cnt = {}; BIENES.filter(b => !b.sin).forEach(b => { const k = normKey(b.norma); if (k) cnt[k] = (cnt[k] || 0) + 1; });
   const rows = DATA.marco.slice().sort((a, b) => (+a.anio - +b.anio) || String(a.norma).localeCompare(b.norma, 'es', { numeric: true }));
-  $('#normas').innerHTML = `<div class="tscroll"><table class="ntable"><thead><tr><th>Norma</th><th>Año</th><th>Carácter</th><th>Objeto</th><th>Asientos</th><th>Estado</th></tr></thead><tbody>${rows.map(r => {
-    const n = cnt[r.norma] || 0;
-    return `<tr><td class="n">${esc(r.norma.replace('Ordenanza ', 'Ord. '))}</td><td>${esc(r.anio)}<br><small class="muted">${esc(String(r.fecha || '').replace(/ \(.*/, ''))}</small></td><td><span class="k">${esc(r.caracter)}</span></td><td>${esc(r.objeto)}${r.deroga ? `<br><small class="muted">Deroga: ${esc(r.deroga)}</small>` : ''}${r.modif ? `<br><small class="muted">Modificada por: ${esc(r.modif)}</small>` : ''}</td><td>${n ? `<a class="cnt" href="#/fichas?q=${encodeURIComponent(r.norma)}">${n}</a>` : '—'}</td><td><small>${esc(r.estado)}</small></td></tr>`;
+  $('#normas').innerHTML = `<div class="tscroll"><table class="ntable"><thead><tr><th>Norma</th><th>Año</th><th>Carácter</th><th>Objeto</th><th>Asientos</th><th>Estado</th><th>Texto</th></tr></thead><tbody>${rows.map(r => {
+    const n = cnt[normKey(r.norma)] || 0;
+    return `<tr><td class="n">${esc(r.norma.replace('Ordenanza ', 'Ord. '))}</td><td>${esc(r.anio)}<br><small class="muted">${esc(String(r.fecha || '').replace(/ \(.*/, ''))}</small></td><td><span class="k">${esc(r.caracter)}</span></td><td>${esc(r.objeto)}${r.deroga ? `<br><small class="muted">Deroga: ${esc(r.deroga)}</small>` : ''}${r.modif ? `<br><small class="muted">Modificada por: ${esc(r.modif)}</small>` : ''}</td><td>${n ? `<a class="cnt" href="#/fichas?q=${encodeURIComponent(r.norma)}">${n}</a>` : '—'}</td><td><small>${esc(r.estado)}</small></td><td><a class="btn small read" href="#/normativa/${normSlug(r.norma)}" title="Leer el texto completo">Leer</a></td></tr>`;
   }).join('')}</tbody></table></div>`;
+  loadOrd().then(O => $$('#normas a.read').forEach(a => { const k = 'Ordenanza ' + a.getAttribute('href').split('/').pop().replace('-', '/'); if (!O[k]) { a.classList.add('ghost'); a.textContent = 'Falta'; a.title = 'Texto aún no digitalizado'; } }));
   $('#desf').innerHTML = `<div class="tscroll"><table class="ntable"><thead><tr><th>Bien evaluado</th><th>Catastro</th><th>Dictamen</th><th>Resultado</th><th>Fundamento</th></tr></thead><tbody>${DATA.desf.map(d => `<tr><td>${esc(d['Inmueble / Bien Evaluado'])}<br><small class="muted">${esc(d['Ubicación'])}</small></td><td class="mono">${esc(d['Datos Catastrales'])}</td><td>${esc(d['Expediente / Dictamen'])}</td><td>${esc(d['Resultado Votación'])}</td><td>${esc(d['Fundamento del Rechazo'])}</td></tr>`).join('')}</tbody></table></div>`;
 }
 
