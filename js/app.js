@@ -1898,7 +1898,7 @@ function fillOrdBox(box) {
     if (!o) { body.innerHTML = missingOrd(k); return; }
     const m = marcoOf(k);
     body.innerHTML = `<div class="ordbar no-print">${m && m.fecha ? `<small class="muted">Sanción: ${esc(String(m.fecha).replace(/ \(.*/, ''))}</small>` : ''}
-      <span><button class="btn small" data-act="full">Pantalla completa</button>${o.pdf ? ` <a class="btn small" href="${o.pdf}" target="_blank" rel="noopener">PDF original</a>` : ''}</span></div>
+      <span><button class="btn small" data-act="full">Pantalla completa</button>${o.pdf ? ` <a class="btn small" href="${o.pdf}" target="_blank" rel="noopener">${esc(o.lbl || 'PDF original')}</a>` : ''}</span></div>
       ${box.dataset.art ? `<p class="muted small no-print">El artículo que alcanza a este bien (${esc(box.dataset.art)}) aparece resaltado.</p>` : ''}
       <article class="ordtext">${ordHTML(o.t, box.dataset.art)}</article><p class="osrc muted">${esc(o.src)}</p>`;
     $('[data-act=full]', body).onclick = () => { location.hash = '#/normativa/' + normSlug(k); };
@@ -1925,7 +1925,7 @@ function openReader(k, fromRoute) {
   loadOrd().then(O => {
     const o = O[k], body = $('.rd-body', d);
     if (!o) { body.innerHTML = missingOrd(k); $('.rd-tools', d).style.display = 'none'; return; }
-    $('.rd-act', d).innerHTML = `${o.pdf ? `<a class="btn small" href="${o.pdf}" target="_blank" rel="noopener">PDF original</a>` : ''} <button class="btn small" data-act="cp">Copiar enlace</button> <button class="btn small" data-act="pr">Imprimir</button>`;
+    $('.rd-act', d).innerHTML = `${o.pdf ? `<a class="btn small" href="${o.pdf}" target="_blank" rel="noopener">${esc(o.lbl || 'PDF original')}</a>` : ''} <button class="btn small" data-act="cp">Copiar enlace</button> <button class="btn small" data-act="pr">Imprimir</button>`;
     const draw = q => {
       body.innerHTML = `<article class="ordtext">${ordHTML(o.t, '', q)}</article><p class="osrc muted">${esc(o.src)}</p>
       ${asientos.length ? `<div class="rd-bienes"><h4>Bienes del Registro alcanzados (${asientos.length})</h4><ul>${asientos.map(b => `<li><a href="#/ficha/${b.id}">${b.sin ? 'S/O' : 'Nº ' + b.id} · ${esc(b.n)}</a> <small class="muted">${esc(b.art)}</small></li>`).join('')}</ul></div>` : ''}`;
