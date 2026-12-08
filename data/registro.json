@@ -6816,7 +6816,16 @@
    "lsrc": "Parcelario 2024 · nomenclatura del texto de la ordenanza",
    "lst": "parcela",
    "pc": "Circ. I · Secc. A · Mz. 56 · Pc. 3F",
-   "fotos": [],
+   "fotos": [
+    {
+     "src": "img/b96-1.jpg",
+     "cap": "Interior del comercio de Miguel Peláez en la época de su funcionamiento: mostrador, estanterías y entrepiso. En el centro, Miguel Peláez. Foto Rembrant, Buenos Aires"
+    },
+    {
+     "src": "img/b96-2.jpg",
+     "cap": "El salón de ventas visto en profundidad, con el personal tras el mostrador y el depósito al fondo. Foto Rembrant, Buenos Aires"
+    }
+   ],
    "sin": false,
    "pt": [
     -59.446234,
