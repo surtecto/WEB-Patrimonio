@@ -272,11 +272,11 @@ function ptOf(b) {
 async function boot() {
   initTheme();
   const [reg, loc] = await Promise.all([
-    fetch('data/registro.json').then(r => {
+    fetch('data/registro.json', { cache: 'no-cache' }).then(r => {
       if (!r.ok) throw new Error('Error al cargar data/registro.json (HTTP ' + r.status + ')');
       return r.json();
     }),
-    fetch('data/localizaciones.json').then(r => r.ok ? r.json() : { features: [] }).catch(() => ({ features: [] }))
+    fetch('data/localizaciones.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : { features: [] }).catch(() => ({ features: [] }))
   ]);
   DATA = reg; BIENES = reg.bienes; BIENES.forEach(b => BY[b.id] = b);
   (loc.features || []).forEach(f => { if (f.properties && f.properties.id) REPO_LOC[f.properties.id] = f; });
