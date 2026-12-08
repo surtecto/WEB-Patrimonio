@@ -30,7 +30,9 @@
     "Ord. municipal 49/88 (7/6/1988): Monumento Histórico Municipal",
     "Ley provincial 10.965 (1990): Monumento Histórico Provincial",
     "Decreto PEN 616/2021: Monumento Histórico Nacional — uno de los dos bienes del partido con declaratoria nacional, junto con el sepulcro de Larrañaga (Dec. 633/2017)",
-    "Figura en la Carta Postal de Grondona (1863) y en el Registro Gráfico provincial (1864)"
+    "Figura en la Carta Postal de Grondona (1863) y en el Registro Gráfico provincial (1864)",
+    "Partida municipal 649 · ARBA 649 (base de la Comisión, 2021; a verificar)",
+    "Exención impositiva 2021: Dec. 1108/21"
    ],
    "fuentes": [
     {
@@ -218,7 +220,8 @@
    "res": "Ocupa el sitio del primer oratorio fundacional, donde el 30 de noviembre de 1806 se celebró la misa inaugural con San Andrés Apóstol como patrono: una construcción de adobe con techo de teja de ocho por cinco varas. Sobre el mismo solar se sucedieron las iglesias posteriores; el templo matriz se erige hacia 1832 según la tradición local. Alberga la talla bicentenaria del Apóstol, declarada por separado (Ord. 2053/17).",
    "datos": [
     "Lugar Histórico — Ord. 83/88, art. 1 inc. b",
-    "Misa fundacional: 30/11/1806"
+    "Misa fundacional: 30/11/1806",
+    "Partida municipal 20877 · ARBA 8247 (base de la Comisión, 2021; a verificar)"
    ],
    "fuentes": [
     {
@@ -297,7 +300,8 @@
    "res": "Palacio Municipal proyectado por el arquitecto Fernando Ortiz —autor también del edificio del Tiro Federal—, habilitado en 1908 e inaugurado oficialmente en 1910, en el marco del Centenario. Es sede del gobierno comunal y contiene la Pinacoteca y el mural del Pbro. Vicente Piñero, ambos protegidos.",
    "datos": [
     "Lugar Significativo — Ord. 83/88, art. 2 inc. a",
-    "Arq. Fernando Ortiz · 1908/1910"
+    "Arq. Fernando Ortiz · 1908/1910",
+    "Partida municipal 8297 · ARBA 8297 (base de la Comisión, 2021; a verificar)"
    ],
    "fuentes": [],
    "g": [
@@ -387,7 +391,8 @@
    "res": "Primer edificio propio del Correo en la ciudad, inaugurado en 1938 sobre un terreno que la Intendencia cedió al Gobierno Nacional, frente a la Plaza San Martín. Integra el conjunto institucional del centro fundacional.",
    "datos": [
     "Lugar Significativo — Ord. 83/88",
-    "Titular catastral: Estado Nacional (KML)"
+    "Titular catastral: Estado Nacional (KML)",
+    "Partida municipal 20707 · ARBA 3785 (base de la Comisión, 2021; a verificar)"
    ],
    "fuentes": [],
    "g": [
@@ -720,7 +725,8 @@
    "res": "Tercer cementerio del pueblo, construido a raíz de la mortandad provocada por las epidemias de fiebre amarilla y cólera de 1869-1871; sus obras concluyeron el 29 de noviembre de 1873. Fue clausurado en 1919 al habilitarse el Cementerio Norte; en 1980 se dispuso el traslado de restos. Guarda la memoria de las primeras generaciones gilenses.",
    "datos": [
     "Lugar Histórico — Ord. 119/88, art. 1 inc. c",
-    "Habilitado 1873 · cerrado 1919"
+    "Habilitado 1873 · cerrado 1919",
+    "Partida municipal 8658 · ARBA 8658 (base de la Comisión, 2021; a verificar)"
    ],
    "fuentes": [
     {
@@ -836,8 +842,8 @@
    "loc": "Azcuénaga",
    "locRaw": "Azcuénaga",
    "ubi": "Predio de la estación",
-   "cat": "",
-   "catSrc": "",
+   "cat": "Circ XII; Secc A; Fr 1",
+   "catSrc": "Base de datos de la Comisión, 2021 (a verificar registralmente)",
    "tipo": "Inmueble",
    "cats": [
     "1"
@@ -993,7 +999,8 @@
    "datos": [
     "Lugar Histórico — Ord. 119/88, art. 1 inc. g",
     "Batalla: 28/6/1820",
-    "Circ. IV, parcela 296c"
+    "Circ. IV, parcela 296c",
+    "Partida municipal 1729 · ARBA 1729 (base de la Comisión, 2021; a verificar)"
    ],
    "fuentes": [
     {
@@ -1152,11 +1159,12 @@
    "fund": "Solar ocupado desde 1847 por la casa de comercio de Juan Simón Cucullú y luego por la firma Nicolás Méndez desde 1879; edificio actual inaugurado en 1929.",
    "alta": false,
    "corr": "",
-   "obs": "Comercio y arquitectura clásica de esquina.",
+   "obs": "Comercio y arquitectura clásica de esquina. · Nomenclatura a verificar en catastro: la base 2021 de la Comisión consigna «Circ I; Secc A; Mz 44; Pc 4C».",
    "res": "Esquina comercial que ocupó desde 1847 la casa de comercio de Juan Simón Cucullú —fundador de la estación y el pueblo que llevan su nombre— y, desde 1879, la firma de Nicolás Méndez. El edificio actual, de lenguaje clásico, se inauguró en 1929. Integra además el «Conjunto de las Cuatro Esquinas» con dictamen preventivo.",
    "datos": [
     "Lugar Significativo — Ord. 119/88, art. 2 inc. a",
-    "Edificio actual: 1929"
+    "Edificio actual: 1929",
+    "Partida municipal 20582 · ARBA 2738 (base de la Comisión, 2021; a verificar)"
    ],
    "fuentes": [
     {
@@ -1239,11 +1247,12 @@
    "fund": "Terreno adquirido en 1864 por el Juez de Paz Estaquio Sosa para una escuela de primeras letras; edificio actual inaugurado en 1910 junto con bustos de Sarmiento y Rivadavia costeados por suscripción popular.",
    "alta": false,
    "corr": "",
-   "obs": "Vivienda Saturnina González de Minutti.",
+   "obs": "Vivienda Saturnina González de Minutti. · Nomenclatura a verificar en catastro: la base 2021 de la Comisión consigna «Circ I; Secc A; Mz 69; Pc 1».",
    "res": "El terreno fue adquirido el 12 de noviembre de 1864 por el Juez de Paz Eustaquio Sosa para una escuela de primeras letras; el edificio actual se inauguró el 25 de mayo de 1910 junto con bustos de bronce de Sarmiento y Rivadavia costeados por suscripción popular. La planilla 2024 le asignaba un catastro rural (Circ. IX) y una observación ajena, repetidos en otros asientos: el KML de lugares declarados la ubica en Rivadavia y Belgrano (Mz. 69), que se adopta.",
    "datos": [
     "Lugar Significativo — Ord. 119/88, art. 2 inc. b",
-    "Edificio: 25/5/1910"
+    "Edificio: 25/5/1910",
+    "Partida municipal 9017 · ARBA 9017 (base de la Comisión, 2021; a verificar)"
    ],
    "fuentes": [
     {
@@ -1330,7 +1339,8 @@
    "res": "Edificio construido como mercado municipal: el terreno se adquirió por ordenanza del 8 de enero de 1911 y el proyecto fue encomendado al arquitecto Luis B. Roca; lo construyó la empresa Pascual Terreri e hijos y se inauguró en julio de 1913. Por ordenanza del 27 de octubre de 1948 pasó a ser estación terminal de ómnibus; hoy es sede del Complejo Museográfico y Cultural, que custodia varios bienes muebles declarados.",
    "datos": [
     "Lugar Significativo — Ord. 119/88, art. 2 inc. c",
-    "Arq. Luis B. Roca · 1913"
+    "Arq. Luis B. Roca · 1913",
+    "Partida municipal 2814 · ARBA 2814 (base de la Comisión, 2021; a verificar)"
    ],
    "fuentes": [
     {
@@ -1387,8 +1397,8 @@
    "loc": "San Andrés de Giles",
    "locRaw": "San Andrés de Giles",
    "ubi": "Morgan y España",
-   "cat": "",
-   "catSrc": "",
+   "cat": "Circ I; Secc A; Fr 10; Pc 1A",
+   "catSrc": "Base de datos de la Comisión, 2021 (a verificar registralmente)",
    "tipo": "Inmueble",
    "cats": [
     "1"
@@ -1409,7 +1419,8 @@
    "res": "Abierta por decreto provincial del 24 de mayo de 1889 como estación del tranway rural de Federico Lacroze (a caballo); en 1897 pasó a ser «Ferrocarril Rural de la Provincia de Buenos Aires» con locomotoras a vapor, en 1906 «Ferrocarril Central Buenos Aires» y, tras la nacionalización, F.C. Gral. Urquiza. El edificio no ha variado sustancialmente desde la inauguración del servicio.",
    "datos": [
     "Lugar Significativo — Ord. 119/88, art. 2 inc. d",
-    "Apertura: 1889"
+    "Apertura: 1889",
+    "Partida municipal 11093 · ARBA 11093 (base de la Comisión, 2021; a verificar)"
    ],
    "fuentes": [
     {
@@ -1552,7 +1563,8 @@
    "res": "La Biblioteca fue fundada en 1900 por un grupo de docentes y funcionó hasta 1927 en una dependencia de la Escuela Nº 1. Su edificio propio, construido bajo la presidencia del Dr. Horacio E. Ruggiero, se inauguró el 30 de noviembre de 1927 con la visita del gobernador Valentín Vergara.",
    "datos": [
     "Lugar Significativo — Ord. 119/88, art. 2 inc. f",
-    "Fundación 1900 · edificio 1927"
+    "Fundación 1900 · edificio 1927",
+    "Partida municipal 20730 · ARBA 3165 (base de la Comisión, 2021; a verificar)"
    ],
    "fuentes": [
     {
@@ -1627,11 +1639,12 @@
    "fund": "Creado en 1902 por la Liga Patriótica Nacional, en terreno donado por José Pichetto y Emilia L. de Cucullú; edificio proyectado por el arquitecto Fernando Ortiz.",
    "alta": false,
    "corr": "",
-   "obs": "Parque cívico y deportivo.",
+   "obs": "Parque cívico y deportivo. · Nomenclatura a verificar en catastro: la base 2021 de la Comisión consigna «Circ I; Secc A; Mz 150; Pc 9».",
    "res": "Creado en 1902 por la Liga Patriótica Nacional, presidida localmente por el diputado Juan B. Etcheverry, en terreno donado por José Pichetto y ampliado por donación de Emilia L. de Cucullú. El edificio, proyectado por el arquitecto Fernando Ortiz y construido por Marcelino Di Cecco, se inauguró el 7 de diciembre de 1902. Su parque contiene el Monumento a Mitre y la Fuente del Tiro Federal.",
    "datos": [
     "Lugar Significativo — Ord. 119/88, art. 2 inc. g",
-    "Arq. Fernando Ortiz · 7/12/1902"
+    "Arq. Fernando Ortiz · 7/12/1902",
+    "Partida municipal 2352 · ARBA 2352 (base de la Comisión, 2021; a verificar)"
    ],
    "fuentes": [
     {
@@ -1939,7 +1952,8 @@
    "res": "Casa donde el Dr. Héctor J. Cámpora desarrolló su vida profesional y familiar. Odontólogo, llegó a Giles por influencia de su cuñado el Dr. Collazo; fue funcionario municipal desde 1944, diputado y presidente de la Cámara de Diputados de la Nación y Presidente de la Nación (25 de mayo – 13 de julio de 1973). Hoy funciona allí la Asociación Civil Casa Héctor J. Cámpora.",
    "datos": [
     "Lugar Significativo — Ord. 119/88, art. 2 inc. j",
-    "San Martín 791"
+    "San Martín 791",
+    "Partida municipal 21252 · ARBA 2101 (base de la Comisión, 2021; a verificar)"
    ],
    "fuentes": [
     {
@@ -2025,7 +2039,8 @@
    "obs": "Capilla religiosa histórica.",
    "res": "Primera capilla fundada en la ciudad después de la iglesia parroquial; la tradición oral sitúa su inauguración el 18 de mayo de 1884. Venera la imagen de la Virgen de Monte Novi, traída de Italia hacia 1874 por el vecino Roque Distéfano.",
    "datos": [
-    "Lugar Significativo — Ord. 119/88, art. 2 inc. k"
+    "Lugar Significativo — Ord. 119/88, art. 2 inc. k",
+    "Partida municipal 24237 · ARBA 8181 (base de la Comisión, 2021; a verificar)"
    ],
    "fuentes": [
     {
@@ -2096,11 +2111,12 @@
    "fund": "Edificio primitivo inaugurado en 1906 en terreno y con ladrillos donados por el general Julio A. Roca, dos veces presidente constitucional argentino.",
    "alta": false,
    "corr": "",
-   "obs": "Vivienda Saturnina González de Minutti.",
+   "obs": "Vivienda Saturnina González de Minutti. · Nomenclatura a verificar en catastro: la base 2021 de la Comisión consigna «Circ VII; Secc A; Mz 4; Pc 7».",
    "res": "Primitivo edificio escolar inaugurado el 1º de mayo de 1906 en terreno donado por el Gral. Julio A. Roca, quien aportó también los ladrillos para iniciar la obra. La planilla 2024 le atribuía un catastro y una observación que corresponden a la Escuela Nº 5 de Cucullú; se adopta la parcela del KML (Circ. VII, Secc. A, Mz. 4, Pc. 7).",
    "datos": [
     "Lugar Significativo — Ord. 119/88, art. 2 inc. l",
-    "Inauguración: 1/5/1906"
+    "Inauguración: 1/5/1906",
+    "Partida municipal 8774 · ARBA 8774 (base de la Comisión, 2021; a verificar)"
    ],
    "fuentes": [
     {
@@ -2175,7 +2191,8 @@
    "res": "Primera capilla levantada en el área rural del partido y centro de evangelización de una vasta zona a cargo de los Padres Pasionistas. Inaugurada en octubre de 1907, de estilo neorrománico, con interiores en madera y símil mármol.",
    "datos": [
     "Lugar Significativo — Ord. 119/88, art. 2 inc. ll",
-    "Inauguración: 10/1907"
+    "Inauguración: 10/1907",
+    "Partida municipal 8926 · ARBA 8926 (base de la Comisión, 2021; a verificar)"
    ],
    "fuentes": [
     {
@@ -2761,7 +2778,8 @@
    "res": "Vivienda, entre 1940 y 1952, del escritor y periodista gilense Alejandro Vignati (San Andrés de Giles, 1934 – Caracas, 1983), autor de «El triángulo mortal de las Bermudas» (1975) y de numerosos ensayos de «realismo fantástico». La comunidad lo recuerda con el Certamen Literario que lleva su nombre.",
    "datos": [
     "Lugar Significativo — Ord. 58/91",
-    "25 de Mayo y Sarmiento (esq. NE) · I-A-33-11"
+    "25 de Mayo y Sarmiento (esq. NE) · I-A-33-11",
+    "Partida municipal 20454 · ARBA 2466 (base de la Comisión, 2021; a verificar)"
    ],
    "fuentes": [
     {
@@ -2836,7 +2854,8 @@
    "res": "Almacén de ramos generales fundado hacia 1885 por los españoles José Terrén y Félix Castrillo, uno de los comercios fundacionales de Azcuénaga. Conserva instalaciones originales de gran valor testimonial. La ordenanza impone la leyenda «afectado por Ordenanza 20/93» en los certificados de dominio y habilita acuerdos de desgravación con los propietarios.",
    "datos": [
     "Lugar Significativo — Ord. 20/93",
-    "Fundación c. 1885"
+    "Fundación c. 1885",
+    "Partida ARBA 4165 (base de la Comisión, 2021; a verificar)"
    ],
    "fuentes": [
     {
@@ -2919,7 +2938,8 @@
    "res": "Fachada de la sede de la Asociación Italiana de Socorros Mutuos «Porvenir de Italia», construida a fines del siglo XIX, testimonio de la inmigración italiana y de su vida mutual.",
    "datos": [
     "Lugar Significativo y Patrimonio Histórico — Ord. 150/94",
-    "Mitre 241"
+    "Mitre 241",
+    "Partida municipal 23566 · ARBA 3170 (base de la Comisión, 2021; a verificar)"
    ],
    "fuentes": [],
    "g": [
@@ -2979,8 +2999,8 @@
    "loc": "Tuyutí",
    "locRaw": "Tuyutí",
    "ubi": "Paraje Tuyutí",
-   "cat": "",
-   "catSrc": "",
+   "cat": "Circ X; Secc A; Mz 3; Pc 8",
+   "catSrc": "Base de datos de la Comisión, 2021 (a verificar registralmente)",
    "tipo": "Inmueble",
    "cats": [
     "1"
@@ -3001,7 +3021,8 @@
    "res": "Antiguo edificio escolar del paraje rural Tuyutí, levantado en terreno cedido por Cipriano Casado y Luis Contreras e inaugurado oficialmente en 1905. La Comisión cuenta con un relevamiento fotográfico y planimétrico (2011) que documenta su estado y el pedido de obras por filtraciones.",
    "datos": [
     "Lugar Significativo — Ord. 568/99",
-    "Inauguración: 1905"
+    "Inauguración: 1905",
+    "Partida municipal 8868 · ARBA 8868 (base de la Comisión, 2021; a verificar)"
    ],
    "fuentes": [
     {
@@ -3065,7 +3086,8 @@
    "res": "Antigua pulpería del siglo XIX convertida en almacén de campaña sobre el camino a Capilla del Señor, en el paraje Los Manueles. Junto a él se originó en 1916 la Escuela Rural Nº 20. Conserva sus características originales.",
    "datos": [
     "Lugar Significativo — Ord. 688/01",
-    "Circ. IV, parcela 301"
+    "Circ. IV, parcela 301",
+    "Partida municipal 1709 · ARBA 1709 (base de la Comisión, 2021; a verificar)"
    ],
    "fuentes": [],
    "g": [
@@ -3131,10 +3153,11 @@
    "fund": "Vieja casona que perteneciera a la Sra. Saturnina González de Minutti, sede de la primitiva Escuela Nº 5.",
    "alta": false,
    "corr": "",
-   "obs": "Vivienda Saturnina González de Minutti.",
+   "obs": "Vivienda Saturnina González de Minutti. · Nomenclatura a verificar en catastro: la base 2021 de la Comisión consigna «Circ IX; Secc D; Mz 12; Pc 41».",
    "res": "Casona que perteneció a Saturnina González de Minutti y fue sede de la primitiva Escuela Nº 5 de Cucullú, frente a la estación.",
    "datos": [
-    "Lugar Significativo — Ord. 688/01"
+    "Lugar Significativo — Ord. 688/01",
+    "Partida municipal 5296 · ARBA 5296 (base de la Comisión, 2021; a verificar)"
    ],
    "fuentes": [],
    "g": [
@@ -3180,10 +3203,11 @@
    "fund": "Escuela que cumple su Centenario, conocida como \"Escuela de Santía\" por el donante de las tierras; conserva parte de una casona con mirador.",
    "alta": false,
    "corr": "",
-   "obs": "Escuela de campo representativa.",
+   "obs": "Escuela de campo representativa. · Nomenclatura a verificar en catastro: la base 2021 de la Comisión consigna «Circ XIV; Pc 1846A».",
    "res": "Escuela rural conocida como «Escuela de Santía» por el donante de las tierras; al declararse cumplía su centenario y conservaba parte de una casona con mirador.",
    "datos": [
-    "Lugar Significativo — Ord. 688/01"
+    "Lugar Significativo — Ord. 688/01",
+    "Partida municipal 1571 · ARBA 1571 (base de la Comisión, 2021; a verificar)"
    ],
    "fuentes": [],
    "g": [
@@ -3233,7 +3257,8 @@
    "res": "Edificio de 1888 mandado construir por Pedro Gaillardou, uno de los primeros pobladores de Azcuénaga; conserva sus características edilicias originales y un molino de viento único en la zona.",
    "datos": [
     "Lugar Significativo — Ord. 688/01",
-    "Construcción: 1888"
+    "Construcción: 1888",
+    "Partida municipal 8930 · ARBA 8930 (base de la Comisión, 2021; a verificar)"
    ],
    "fuentes": [],
    "g": [
@@ -3285,8 +3310,8 @@
    "loc": "San Andrés de Giles",
    "locRaw": "San Andrés de Giles",
    "ubi": "Camino Soldado Maciel y Diagonal Morgan",
-   "cat": "",
-   "catSrc": "",
+   "cat": "Circ I; Secc A; Mz 303; Pc 3",
+   "catSrc": "Base de datos de la Comisión, 2021 (a verificar registralmente)",
    "tipo": "Inmueble",
    "cats": [
     "1"
@@ -3306,7 +3331,9 @@
    "obs": "Se encomienda señalización con cartel indicador; se notifica al Círculo Criollo El Lucero, al Centro de Estudios Históricos y a los propietarios. · Almacén histórico periurbano.",
    "res": "Almacén periurbano que fue parada obligada de los reseros en su paso hacia el Camino de las Tropas. La norma lo ubica en Camino Soldado Maciel y Diagonal Morgan: pendiente de localización precisa.",
    "datos": [
-    "Lugar Significativo — Ord. 826/03"
+    "Lugar Significativo — Ord. 826/03",
+    "Partida municipal 23658 · ARBA 6632 (base de la Comisión, 2021; a verificar)",
+    "Exención impositiva 2021: Dec. 1295/21"
    ],
    "fuentes": [],
    "g": null,
@@ -3392,8 +3419,8 @@
    "loc": "San Andrés de Giles",
    "locRaw": "San Andrés de Giles",
    "ubi": "Avenida Lucas Scully y calle Lavalle",
-   "cat": "",
-   "catSrc": "",
+   "cat": "Circ I; Secc A; Mz 14; Pc 5C",
+   "catSrc": "Base de datos de la Comisión, 2021 (a verificar registralmente)",
    "tipo": "Inmueble",
    "cats": [
     "1"
@@ -3413,7 +3440,8 @@
    "obs": "Trazado vial y boulevard histórico fundacional.",
    "res": "Sede de la primitiva Escuela Nº 12, creada en 1905 y conocida como «la escuela de la portada», sobre el antiguo Camino Real (Av. Scully).",
    "datos": [
-    "Lugar Significativo — Ord. 883/03"
+    "Lugar Significativo — Ord. 883/03",
+    "Partida municipal 2843 · ARBA 2843 (base de la Comisión, 2021; a verificar)"
    ],
    "fuentes": [],
    "g": [
@@ -3473,8 +3501,8 @@
    "loc": "Cucullú",
    "locRaw": "Cucullú",
    "ubi": "Cuartel 3º, a pocos kilómetros de la Estación Cucullú",
-   "cat": "",
-   "catSrc": "",
+   "cat": "Circ III; Pc 241E",
+   "catSrc": "Base de datos de la Comisión, 2021 (a verificar registralmente)",
    "tipo": "Inmueble",
    "cats": [
     "1"
@@ -3495,7 +3523,8 @@
    "res": "Posta de correos activa desde la época de Rosas hasta 1870, conocida como «Estancia de Taverna»; su edificación principal con techo de tejas francesas sigue en pie. La norma la sitúa en el Cuartel 3º, a pocos kilómetros de la Estación Cucullú. En las mensuras históricas del AHGBA figura una «Posta de los Rodríguez» a unos 2,5 km al este de Cucullú, que se propone como localización tentativa.",
    "datos": [
     "Lugar Significativo — Ord. 883/03",
-    "Localización tentativa: mensuras AHGBA"
+    "Localización tentativa: mensuras AHGBA",
+    "Partida ARBA 12710 (base de la Comisión, 2021; a verificar)"
    ],
    "fuentes": [
     {
@@ -3546,11 +3575,12 @@
    "fund": "Sede de la Asociación fundada en 1884, con teatro histórico que recibió grandes figuras de la música, el teatro y la danza; conserva elementos originales.",
    "alta": false,
    "corr": "",
-   "obs": "Actualmente sede de la Dirección Municipal de Cultura. · Cine teatro, salón de actos y dependencias.",
+   "obs": "Actualmente sede de la Dirección Municipal de Cultura. · Cine teatro, salón de actos y dependencias. · Nomenclatura a verificar en catastro: la base 2021 de la Comisión consigna «Circ I; Secc A; Mz 82; Pc 11».",
    "res": "Sede de la Asociación Española de Socorros Mutuos, fundada en 1884, con un teatro histórico que recibió figuras de la música, el teatro y la danza. Conserva elementos originales y hoy es sede de la Dirección Municipal de Cultura.",
    "datos": [
     "Lugar Significativo — Ord. 883/03",
-    "Fundación: 1884"
+    "Fundación: 1884",
+    "Partida municipal 23559 · ARBA 3167 (base de la Comisión, 2021; a verificar)"
    ],
    "fuentes": [],
    "g": [
@@ -3985,7 +4015,8 @@
    "obs": "Actualmente conocida como Casa Lombardi y Casa Manso. · Construcción de valor arquitectónico.",
    "res": "Hacia fines del siglo XIX el solar era un sembradío de alfalfa. Juan Pérez Ovide, comerciante español casado con Clemencia Peláez, estableció allí una casa de ramos generales que prosperó notablemente. Conserva intactas estanterías, escaleras de madera, cielorrasos y columnas; hoy se la conoce también como Casa Lombardi y Casa Manso. En su acera hay argollas para atar caballos declaradas en 2021.",
    "datos": [
-    "Lugar Significativo — Ord. 1064/05"
+    "Lugar Significativo — Ord. 1064/05",
+    "Partida municipal 20878 · ARBA 10959 (base de la Comisión, 2021; a verificar)"
    ],
    "fuentes": [
     {
@@ -4064,7 +4095,8 @@
    "res": "Su libro más antiguo fue habilitado en 1891, cuando era la «Farmacia Italiana» del farmacéutico Vicente Mozzarella. En 1918 la compró Ricardo Novelli, que reformó el edificio hacia 1928-1929; una dependencia interior conserva estanterías, mobiliario y frascos de la farmacia anterior a la reforma. Mantiene continuidad familiar y profesional.",
    "datos": [
     "Lugar Significativo — Ord. 1064/05",
-    "En funcionamiento desde 1891"
+    "En funcionamiento desde 1891",
+    "Partida municipal 21428 · ARBA 2849 (base de la Comisión, 2021; a verificar)"
    ],
    "fuentes": [
     {
@@ -4139,10 +4171,11 @@
    "fund": "Uno de los edificios más antiguos e intactos de la Avenida Scully, testimonio del desarrollo y poblamiento del barrio, vinculado a la actividad de bochas de principios del siglo XX.",
    "alta": false,
    "corr": "",
-   "obs": "Emblemático bar y punto de encuentro social.",
+   "obs": "Emblemático bar y punto de encuentro social. · Nomenclatura a verificar en catastro: la base 2021 de la Comisión consigna «Circ I; Secc A; Mz 14; Pc 7».",
    "res": "Edificio construido por el comerciante español Eugenio Rodríguez y alquilado como fonda y alojamiento por la familia Tambutti en las primeras décadas del siglo XX. Su cancha de bochas le dio el nombre de «Chanta Cuatro». Es uno de los edificios más antiguos e intactos de la Av. Scully.",
    "datos": [
-    "Lugar Significativo — Ord. 1064/05"
+    "Lugar Significativo — Ord. 1064/05",
+    "Partida ARBA 13603 (base de la Comisión, 2021; a verificar)"
    ],
    "fuentes": [
     {
@@ -4233,10 +4266,11 @@
    "fund": "Edificio de la primera mitad del siglo XX, de arquitectura sobria y elegante, integrante de un conjunto tradicional junto a la ex-terminal y antiguo mercado.",
    "alta": false,
    "corr": "",
-   "obs": "Edificio de valor arquitectónico destacado.",
+   "obs": "Edificio de valor arquitectónico destacado. · Nomenclatura a verificar en catastro: la base 2021 de la Comisión consigna «Circ I; Secc A; Mz 70; Pc 13».",
    "res": "Edificio de la primera mitad del siglo XX, de dos plantas con ventanales balconeados, adornos y relieves; fue casa de familia, clínica privada y geriátrico. Integra un conjunto con la ex terminal (antiguo mercado), obra de la misma empresa constructora Terreri.",
    "datos": [
-    "Lugar Significativo — Ord. 1064/05"
+    "Lugar Significativo — Ord. 1064/05",
+    "Partida municipal 20922 · ARBA 3232 (base de la Comisión, 2021; a verificar)"
    ],
    "fuentes": [
     {
@@ -4455,7 +4489,8 @@
    "obs": "Fonda tradicional del pueblo de Azcuénaga.",
    "res": "Edificio centenario (c. 1903), la fonda «El Piamonte» o de Sforzini, donde actuaban payadores; ligado al origen del Club Recreativo Azcuénaga/Apolo y a la vida social del pueblo.",
    "datos": [
-    "Lugar Significativo — Ord. 1223/07"
+    "Lugar Significativo — Ord. 1223/07",
+    "Partida municipal 2138 · ARBA 3128 (base de la Comisión, 2021; a verificar)"
    ],
    "fuentes": [
     {
@@ -4529,7 +4564,8 @@
    "obs": "Centro social y cultural histórico de Azcuénaga.",
    "res": "Edificio de 1888, primera fonda de la localidad y sede histórica del Club Recreativo Apolo (1920), uno de los primeros clubes de la zona rural gilense, con equipo de fútbol y cancha de bochas.",
    "datos": [
-    "Lugar Significativo — Ord. 1223/07"
+    "Lugar Significativo — Ord. 1223/07",
+    "Partida municipal 3207 · ARBA 3207 (base de la Comisión, 2021; a verificar)"
    ],
    "fuentes": [
     {
@@ -4757,8 +4793,8 @@
    "loc": "San Andrés de Giles",
    "locRaw": "San Andrés de Giles",
    "ubi": "Calle Pichetto entre Guevara y Alem",
-   "cat": "",
-   "catSrc": "",
+   "cat": "Circ I; Secc C; Mz 278; Pc 4B",
+   "catSrc": "Base de datos de la Comisión, 2021 (a verificar registralmente)",
    "tipo": "Inmueble",
    "cats": [
     "1"
@@ -4778,7 +4814,8 @@
    "obs": "Art. 2º encomienda al DE la identificación precisa del inmueble. · Primitivo edificio escolar urbano.",
    "res": "Sede de la Escuela Primaria Nº 3 «Gral. José de San Martín» entre 1894 y 1944, conocida como «escuelita de Sobot»; hoy residencia de las familias Sobot y Fabrizzi. La ordenanza encomienda al D.E. la identificación precisa del inmueble (calle Pichetto entre Guevara y Alem): pendiente.",
    "datos": [
-    "Lugar Significativo — Ord. 1322/08"
+    "Lugar Significativo — Ord. 1322/08",
+    "Partida municipal 23257 · ARBA 2277 (base de la Comisión, 2021; a verificar)"
    ],
    "fuentes": [],
    "g": null,
@@ -4837,8 +4874,8 @@
    "loc": "San Andrés de Giles",
    "locRaw": "San Andrés de Giles",
    "ubi": "Calle 25 de Mayo Nº 960, entre Alsina y Carlos Pellegrini",
-   "cat": "",
-   "catSrc": "",
+   "cat": "Circ I; Secc A; Mz 108; Pc 10",
+   "catSrc": "Base de datos de la Comisión, 2021 (a verificar registralmente)",
    "tipo": "Inmueble",
    "cats": [
     "1"
@@ -4859,7 +4896,9 @@
    "res": "Salón de remates de la calle 25 de Mayo 960, donde el martillero Héctor Horacio Burgos realizó su primer remate el 23 de junio de 1963. El remate dominical «sin base», con sus frases que ya son parte del habla local («¡Tarde, dijo Burgos!»), convoca a vecinos y turistas desde hace más de seis décadas.",
    "datos": [
     "Lugar Significativo — Ord. 1753/14",
-    "Primer remate: 23/6/1963"
+    "Primer remate: 23/6/1963",
+    "Partida municipal 21560 · ARBA 3093 (base de la Comisión, 2021; a verificar)",
+    "Exención impositiva 2021: Dec. 1066/21"
    ],
    "fuentes": [
     {
@@ -4907,7 +4946,8 @@
    "res": "Primera escuela secundaria oficial del distrito, nacida como Colegio Nacional por gestión de Héctor J. Cámpora, que obtuvo su oficialización el 5 de julio de 1948; el apoyo de Eva Perón, que la visitó en octubre de 1948, fue decisivo. El edificio, de estilo «californiano», ocupa una manzana completa y fue construido en los años 50, con gimnasio cubierto y una biblioteca de casi 13.000 volúmenes. Tras 1955 tomó el nombre de Fray Mamerto Esquiú.",
    "datos": [
     "Lugar Significativo — Ord. 1787/14",
-    "Oficialización: 5/7/1948"
+    "Oficialización: 5/7/1948",
+    "Partida municipal 2046 · ARBA 2046 (base de la Comisión, 2021; a verificar)"
    ],
    "fuentes": [
     {
@@ -4994,8 +5034,8 @@
    "loc": "Azcuénaga",
    "locRaw": "Azcuénaga",
    "ubi": "Avda. Pedro Terrén y El Ombú",
-   "cat": "",
-   "catSrc": "",
+   "cat": "Circ XII; Secc A; Mz 11; Pc 8",
+   "catSrc": "Base de datos de la Comisión, 2021 (a verificar registralmente)",
    "tipo": "Inmueble",
    "cats": [
     "1"
@@ -5015,7 +5055,8 @@
    "obs": "",
    "res": "Edificio donde funcionan panaderías desde 1887, con horno a leña, uno de los atractivos turísticos de Azcuénaga. Emplazamiento exacto (Av. Pedro Terrén y El Ombú): pendiente.",
    "datos": [
-    "Lugar Significativo — Ord. 1851/15"
+    "Lugar Significativo — Ord. 1851/15",
+    "Partida ARBA 2462 (base de la Comisión, 2021; a verificar)"
    ],
    "fuentes": [],
    "g": null,
@@ -5031,8 +5072,8 @@
    "loc": "Azcuénaga",
    "locRaw": "Azcuénaga",
    "ubi": "Avda. Pedro Terrén",
-   "cat": "",
-   "catSrc": "",
+   "cat": "Circ XII; Secc A; Mz 11; Pc 7",
+   "catSrc": "Base de datos de la Comisión, 2021 (a verificar registralmente)",
    "tipo": "Inmueble",
    "cats": [
     "1"
@@ -5052,7 +5093,8 @@
    "obs": "",
    "res": "Sastrería de la familia Capecci en funcionamiento desde fines de la década de 1920, hoy restaurante. Emplazamiento exacto: pendiente.",
    "datos": [
-    "Lugar Significativo — Ord. 1851/15"
+    "Lugar Significativo — Ord. 1851/15",
+    "Partida ARBA 3229 (base de la Comisión, 2021; a verificar)"
    ],
    "fuentes": [],
    "g": null,
@@ -5068,8 +5110,8 @@
    "loc": "Azcuénaga",
    "locRaw": "Azcuénaga",
    "ubi": "Avda. Pedro Terrén",
-   "cat": "",
-   "catSrc": "",
+   "cat": "Circ XII; Secc A; Mz 11; Pc 5E",
+   "catSrc": "Base de datos de la Comisión, 2021 (a verificar registralmente)",
    "tipo": "Inmueble",
    "cats": [
     "1"
@@ -5089,7 +5131,8 @@
    "obs": "",
    "res": "Edificio de 1888, ex almacén de ramos generales de la familia Picchi, que conserva el estilo constructivo del siglo XIX; hoy restaurante. Emplazamiento exacto: pendiente.",
    "datos": [
-    "Lugar Significativo — Ord. 1851/15"
+    "Lugar Significativo — Ord. 1851/15",
+    "Partida ARBA 2461 (base de la Comisión, 2021; a verificar)"
    ],
    "fuentes": [
     {
@@ -5508,7 +5551,8 @@
    "obs": "Actualmente cedido en comodato al Centro de Jubilados y Pensionados 'San Andrés'. · Ex Club Cutillas y Centro de Jubilados.",
    "res": "Ex sede social del Club Atlético Cutillas (fundado en 1939), de propiedad municipal; hoy en comodato al Centro de Jubilados «San Andrés». Primera declaratoria dictada bajo el régimen de la Ord. 2182/19.",
    "datos": [
-    "Histórico-Simbólico — Ord. 2346/21"
+    "Histórico-Simbólico — Ord. 2346/21",
+    "Partida ARBA 2293 (base de la Comisión, 2021; a verificar)"
    ],
    "fuentes": [],
    "g": [
@@ -5607,7 +5651,8 @@
    "res": "Casa de estilo italianizante (c. 1925). Perteneció primero al Dr. Héctor Pedro Collazo, médico llegado en 1916, casado con Carmen Cámpora —media hermana de Héctor J. Cámpora—, director del Hospital (1930), presidente del H.C.D. (1932) e intendente (1948-1950), recordado como «padre de los pobres». Desde el 6 de septiembre de 1940 fue casa y consultorio del Dr. Beltrán Oscar Echandi, casado con Victoria Rubianes, hermana de la actriz y cantante Amanda Ledesma, esposa de Charlo: la casa recibió a figuras como Alberto Castillo.",
    "datos": [
     "Ord. 2365/21 · I-A-95-2",
-    "Avellaneda 437"
+    "Avellaneda 437",
+    "Partida ARBA 2172 (base de la Comisión, 2021; a verificar)"
    ],
    "fuentes": [
     {
@@ -5704,7 +5749,8 @@
    "res": "En los años 20 fue el almacén de «Carlín» Colombo; lo siguieron Francisco Faccini y Horacio Lobo. Adquirido por la familia Rivero, se inauguró como bar el 30 de noviembre de 1965; cuatro generaciones —el padre, Carlos Pedro Rivero, Yanina y Agustín— lo sostienen sin interrupción. Punto de encuentro de amigos y músicos, con paredes que los parroquianos escriben. La protección alcanza al bar, su vereda y la pérgola; la placa se descubrió en marzo de 2023.",
    "datos": [
     "Ord. 2366/21 · I-A-304-1A",
-    "Bar desde 30/11/1965"
+    "Bar desde 30/11/1965",
+    "Partida ARBA 2169 (base de la Comisión, 2021; a verificar)"
    ],
    "fuentes": [
     {
@@ -8678,5 +8724,5 @@
    "Fundamento del Rechazo": "La Comisión dictaminó por unanimidad que el inmueble no posee características de valor arquitectónico, histórico ni simbólico suficientes para ser incorporado al Registro de Patrimonio Cultural."
   }
  ],
- "generado": "2026-09-29"
+ "generado": "2026-12-08"
 }
