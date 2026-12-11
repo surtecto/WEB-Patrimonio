@@ -281,6 +281,7 @@ async function boot() {
   DATA = reg; BIENES = reg.bienes; BIENES.forEach(b => BY[b.id] = b);
   (loc.features || []).forEach(f => { if (f.properties && f.properties.id) REPO_LOC[f.properties.id] = f; });
   renderInicio(); renderFichasFilters(); renderNormativa(); renderAcerca();
+  if ($('#nReg')) { $('#nReg').textContent = BIENES.filter(b => !b.sin).length; $('#nSin').textContent = BIENES.filter(b => b.sin).length; }
 
   window.addEventListener('hashchange', route); route();
 }
@@ -306,6 +307,8 @@ function parseHash() {
 }
 function route() {
   const { r, a, q } = parseHash();
+  const U = (DATA && DATA.unif) || {};
+  if ((r === 'ficha' || r === 'mapa') && a && U[a] && !BY[a]) { history.replaceState(null, '', '#/' + r + '/' + U[a]); return route(); }
   const view = { inicio: 'inicio', mapa: 'mapa', fichas: 'fichas', ficha: 'ficha', itinerarios: 'itinerarios', calendario: 'calendario', normativa: 'normativa', acerca: 'acerca', posta: 'posta' }[r] || 'inicio';
   $$('.view').forEach(v => v.classList.toggle('on', v.id === 'v-' + view));
   $$('.tabs a, .bottom-nav a').forEach(t => t.classList.toggle('on', t.dataset.r === (view === 'ficha' ? 'fichas' : view)));
@@ -380,16 +383,17 @@ function renderFichasFilters() {
 const norm = s => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 function matchText(b, q) {
   if (!q) return true;
-  const hay = norm([b.id, b.n, b.ubi, b.locRaw, b.norma, b.cat, b.fig, b.res, b.fund, b.obs, b.tipo].join(' '));
+  const hay = norm([b.id, b.n, b.ubi, b.locRaw, b.norma, b.normaTxt, (b.normas || []).map(x => x.n).join(' '), (b.planilla || []).map(x => x.id + ' ' + x.n).join(' '), b.cat, b.fig, b.res, b.fund, b.obs, b.tipo].join(' '));
   return norm(q).split(/\s+/).every(t => hay.includes(t));
 }
 function filtered() {
   const q = $('#fSearch').value, l = $('#fLoc').value, c = $('#fCat').value, t = $('#fTipo').value, s = $('#fLst').value, sin = $('#fSin').checked;
   const est = $('#fEstado')?.value || '';
   const ep = $('#fEpoca')?.value || '';
-  return BIENES.filter(b => (sin || !b.sin) && matchText(b, q) && (!l || b.loc === l) && (!c || b.cats.includes(c)) && (!t || b.tipo === t) &&
+  if (est === 'sin' && !sin) $('#fSin').checked = true;
+  return BIENES.filter(b => (sin || !!est || !b.sin) && matchText(b, q) && (!l || b.loc === l) && (!c || b.cats.includes(c)) && (!t || b.tipo === t) &&
     (!s || (s === 'si' ? located(b) : s === 'no' ? !located(b) : b.fotos.length)) &&
-    (!est || (est === 'sin' ? b.sin : b.estado === est)) &&
+    (!est || (est === 'sin' ? b.sin : String(b.estado).startsWith(est))) &&
     (!ep || (ep === '1988-1999' ? (+b.anio >= 1988 && +b.anio <= 1999) : ep === '2000-2018' ? (+b.anio >= 2000 && +b.anio <= 2018) : (+b.anio >= 2019))));
 }
 function cardHTML(b) {
@@ -400,7 +404,7 @@ function cardHTML(b) {
     `<div class="pat" style="--cc:var(--c${c})"><span>${b.sin ? 'S/O' : b.id}</span><small>sin localizar</small></div>`;
   const st = geomOf(b).st;
   return `<a class="card" href="#/ficha/${b.id}"><div class="th">${th}<span class="id">${b.sin ? 'S/O ' + b.id.slice(1) : 'Nº ' + b.id}</span></div>
-  <div class="bd"><h3>${esc(b.n)}</h3><div class="m">${esc(b.locRaw || b.loc)} · ${esc(b.norma)}${b.anio ? ' · ' + esc(b.anio) : ''}</div>
+  <div class="bd"><h3>${esc(b.n)}</h3><div class="m">${esc(b.locRaw || b.loc)} · ${esc(b.normaTxt || b.norma)}${b.anio ? ' · ' + esc(b.anio) : ''}</div>
   <div class="cc">${b.sin ? '<span class="pill c0">Sin ordenanza</span>' : b.cats.map(k => `<span class="pill c${k}">${CATS[k].n}</span>`).join('')}${!located(b) && st !== 'general' ? '<span class="pill ghost">Sin localizar</span>' : ''}</div></div></a>`;
 }
 function satThumb(lat, lng, c) {
@@ -419,6 +423,13 @@ function renderCards() {
 
 /* ------------ ficha ------------ */
 let MINI;
+function declHTML(b) {
+  return `<section class="decl"><h3>Declaratorias (${b.normas.length})</h3><ol>${b.normas.map(x => {
+    const ext = x.u && /^https?:/.test(x.u);
+    const nm = x.u ? `<a href="${esc(x.u)}"${ext ? ' target="_blank" rel="noopener"' : ''}>${esc(x.n)}</a>` : esc(x.n);
+    return `<li><span class="lvl">${esc(x.lvl)}</span><b>${nm}</b><small class="muted">${esc(x.f)}</small><p>${esc(x.d)}</p></li>`;
+  }).join('')}</ol>${b.id === '1' ? '<p class="muted small no-print">Las tres declaratorias, con el texto de la Ordenanza 49/88 y el plano de mensura, están en la <a href="posta-figueroa/#normativa">web de la Posta</a>.</p>' : ''}</section>`;
+}
 function row(k, v, mono) { return v ? `<dt>${k}</dt><dd${mono ? ' class="mono"' : ''}>${v}</dd>` : ''; }
 function renderFicha(id) {
   const b = BY[id]; const el = $('#ficha');
@@ -446,6 +457,7 @@ function renderFicha(id) {
     ${b.fund ? `<h3>Fundamento del valor patrimonial (texto del registro)</h3><p>${esc(b.fund)}</p>` : ''}
     ${b.obs ? `<h3>Observaciones</h3><p>${esc(b.obs)}</p>` : ''}
     ${b.corr ? `<div class="box warn"><b>Corrección de cita.</b> ${esc(b.corr)}</div>` : ''}
+    ${b.normas ? declHTML(b) : ''}
     ${normKey(b.norma) ? `<details class="ordtxt" id="ordBox" data-k="${esc(normKey(b.norma))}" data-art="${esc(b.art)}"><summary><span>📜 Leer el texto completo de la ${esc(normKey(b.norma))}</span><small class="muted no-print">tal como fue sancionada por el H.C.D.</small></summary><div class="ordbody"><p class="muted">Cargando texto…</p></div></details>` : ''}
     ${b.fuentes.length ? `<h3>Fuentes consultadas</h3><ol class="src">${b.fuentes.map(f => `<li>${f.u ? `<a href="${esc(f.u)}" target="_blank" rel="noopener">${esc(f.t)}</a>` : esc(f.t)}</li>`).join('')}</ol>` : ''}
   </div><aside>
@@ -457,7 +469,7 @@ function renderFicha(id) {
     <h3>Identificación</h3>
     <dl class="dl">${row('Localidad', esc(b.locRaw))}${row('Ubicación', esc(b.ubi))}${row('Catastro', esc(b.cat), 1)}${row('Fuente catastro', esc(b.catSrc))}${row('Parcela vinculada', esc(b.pc), 1)}${row('Tipo de bien', esc(b.tipo))}${row('Categoría', esc(b.catTxt))}</dl>
     <h3>Instrumento</h3>
-    <dl class="dl">${row('Norma de origen', esc(b.norma))}${row('Artículo / inciso', esc(b.art))}${row('Año', esc(b.anio))}${row('Figura de origen', esc(b.fig))}${row('Estado registral', esc(b.estado))}${row('Expediente', esc(b.exp), 1)}${row('Dictamen CMAPCSAG', esc(b.dict))}${row('Régimen', esc(b.reg))}</dl>
+    <dl class="dl">${row(b.normas ? 'Declaratorias' : 'Norma de origen', b.normas ? b.normas.map(n => `${esc(n.lvl)}: ${esc(n.n)}`).join('<br>') : esc(b.norma))}${row('Artículo / inciso', esc(b.art))}${row('Año', esc(b.anio))}${row('Figura de origen', esc(b.fig))}${row('Estado registral', esc(b.estado))}${row('Expediente', esc(b.exp), 1)}${row('Dictamen CMAPCSAG', esc(b.dict))}${row('Régimen', esc(b.reg))}${row('Planilla 2024', (b.planilla || []).map(x => `Asiento Nº ${esc(x.id.slice(1))} («${esc(x.n)}»), unificado en esta ficha`).join('<br>'))}</dl>
   </aside></div>`;
   const shBtn = $('#shareFichaBtn', el); if (shBtn) shBtn.onclick = () => shareFicha(b);
   const ob = $('#ordBox', el);
@@ -490,6 +502,30 @@ const labelsLayer = () => L.layerGroup([
   L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Transportation/MapServer/tile/{z}/{y}/{x}', { maxZoom: 20, maxNativeZoom: 19, opacity: .7 }),
   L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}', { maxZoom: 20, maxNativeZoom: 19 })
 ]);
+/* paneles plegables del mapa: lista lateral, capas y secciones */
+function initMapPanels() {
+  const shell = $('#mapShell'), side = $('#side'), tog = $('#sideToggle'), fold = $('#sideFold');
+  const lay = $('#layers'), head = $('#layHead');
+  const mobile = () => innerWidth < 900;
+  const resize = () => { if (MAP) { MAP.invalidateSize(); setTimeout(() => MAP.invalidateSize(), 230); } };
+  const setSide = open => {
+    if (mobile()) side.classList.toggle('open', open);
+    else { shell.classList.toggle('side-off', !open); store.set('pcsag.side', open); resize(); }
+    fold.setAttribute('aria-expanded', open); tog.setAttribute('aria-expanded', open);
+  };
+  const sideOpen = () => mobile() ? side.classList.contains('open') : !shell.classList.contains('side-off');
+  tog.onclick = () => setSide(!sideOpen());
+  fold.onclick = () => setSide(false);
+  if (!mobile() && store.get('pcsag.side', true) === false) setSide(false);
+  const setLay = open => { lay.classList.toggle('min', !open); head.setAttribute('aria-expanded', open); head.title = open ? 'Plegar el panel de capas' : 'Desplegar el panel de capas'; };
+  head.onclick = () => { const open = lay.classList.contains('min'); setLay(open); store.set('pcsag.layers', open); };
+  setLay(mobile() ? false : store.get('pcsag.layers', true));
+  const secs = store.get('pcsag.laysec', {});
+  $$('.lay-sec', lay).forEach(d => {
+    if (secs[d.dataset.k] === false) d.open = false;
+    d.addEventListener('toggle', () => { secs[d.dataset.k] = d.open; store.set('pcsag.laysec', secs); });
+  });
+}
 function initMap() {
   if (MAP) return;
   MAP = L.map('map', { preferCanvas: false, zoomControl: true }).setView([-34.445, -59.447], 14);
@@ -508,9 +544,7 @@ function initMap() {
   refreshBienes();
   $$('#layers input[type=checkbox]').forEach(cb => cb.onchange = () => toggleLayer(cb.dataset.l, cb.checked));
   $('#mensOp').oninput = e => { if (LAYERS.mensuras) LAYERS.mensuras.setStyle({ fillOpacity: e.target.value / 100 * .5, opacity: Math.min(1, e.target.value / 100 + .2) }); };
-  $('#sideToggle').onclick = () => $('#side').classList.toggle('open');
-  $('#layers h3').onclick = () => $('#layers').classList.toggle('min');
-  if (innerWidth < 900) $('#layers').classList.add('min');
+  initMapPanels();
   // filters
   $('#mapFilters').innerHTML = ['1', '2', '3', '4', '0'].map(c => `<button class="chip" data-c="${c}"><span class="sw" style="background:var(--c${c})"></span>${CATS[c].n}</button>`).join('');
   $$('#mapFilters .chip').forEach(ch => ch.onclick = () => { const c = ch.dataset.c; CAT_ON[c] = !CAT_ON[c]; ch.classList.toggle('off', !CAT_ON[c]); refreshBienes(); });
@@ -548,7 +582,7 @@ function refreshBienes() {
 }
 function popupBien(b) {
   const G = geomOf(b);
-  return `<div class="pop"><h4>${esc(b.n)}</h4><div class="meta">${b.sin ? 'Sin ordenanza' : 'Nº ' + b.id} · ${esc(b.norma)} · ${esc(b.locRaw)}</div>
+  return `<div class="pop"><h4>${esc(b.n)}</h4><div class="meta">${b.sin ? 'Sin ordenanza' : 'Nº ' + b.id} · ${esc(b.normaTxt || b.norma)} · ${esc(b.locRaw)}</div>
   ${b.fotos[0] ? `<img src="${b.fotos[0].src}" alt="" onerror="this.style.display='none'" style="border-radius:8px;margin-bottom:8px;aspect-ratio:16/9;object-fit:cover">` : ''}
   <div>${esc((b.res || b.fund || '').slice(0, 220))}${(b.res || b.fund || '').length > 220 ? '…' : ''}</div>
   <div class="meta" style="margin-top:6px">${LST[G.st] || ''}</div>
@@ -557,15 +591,16 @@ function popupBien(b) {
 function renderMapList() {
   const q = $('#mapSearch').value;
   const list = BIENES.filter(b => inFilter(b) && matchText(b, q));
+  if ($('#sideN')) $('#sideN').textContent = `(${list.length})`;
   $('#mapList').innerHTML = list.map(b => {
     const st = geomOf(b).st; const tag = !located(b) ? (st === 'general' ? '<span class="tag">general</span>' : '<span class="tag pend">sin ubicar</span>') :
       st === 'propuesta' ? '<span class="tag prop">propuesta</span>' : st === 'aprox' ? '<span class="tag aprox">aprox.</span>' : st === 'tentativa' ? '<span class="tag tent">tentativa</span>' : '';
-    return `<div class="item" data-id="${b.id}"><span class="sw" style="background:var(--c${catOf(b)})"></span><div><b>${esc(b.n)}</b><small>${b.sin ? 'S/O' : 'Nº ' + b.id} · ${esc(b.norma)} · ${esc(b.loc)}</small></div>${tag}</div>`;
+    return `<div class="item" data-id="${b.id}"><span class="sw" style="background:var(--c${catOf(b)})"></span><div><b>${esc(b.n)}</b><small>${b.sin ? 'S/O' : 'Nº ' + b.id} · ${esc(b.normaTxt || b.norma)} · ${esc(b.loc)}</small></div>${tag}</div>`;
   }).join('') + (/^[ivx]+[\s\-\/]/i.test(q.trim()) ? `<div class="item" id="nomHint"><span></span><div><b>Buscar parcela «${esc(q)}»</b><small>Enter para ubicar la nomenclatura en el parcelario</small></div></div>` : '');
   $$('#mapList .item[data-id]').forEach(it => it.onclick = () => {
     const b = BY[it.dataset.id];
     if (located(b)) focusBien(b.id); else location.hash = '#/ficha/' + b.id;
-    if (innerWidth < 900) $('#side').classList.remove('open');
+    if (innerWidth < 900) { $('#side').classList.remove('open'); $('#sideToggle').setAttribute('aria-expanded', false); }
   });
   const h = $('#nomHint'); if (h) h.onclick = () => searchNomenclatura(q);
 }
@@ -1861,7 +1896,7 @@ END:VCALENDAR`;
 let ORD = null, ORD_P = null;
 function loadOrd() {
   if (ORD) return Promise.resolve(ORD);
-  if (!ORD_P) ORD_P = fetch('data/ordenanzas.json?v=2').then(r => r.json()).then(j => (ORD = j.textos)).catch(() => { ORD_P = null; return {}; });
+  if (!ORD_P) ORD_P = fetch('data/ordenanzas.json?v=3').then(r => r.json()).then(j => (ORD = j.textos)).catch(() => { ORD_P = null; return {}; });
   return ORD_P;
 }
 function normKey(s) {
@@ -1876,7 +1911,7 @@ function ordHTML(t, art, q) {
   return t.split(/\n{2,}/).map(p => {
     let h = esc(p.trim());
     if (rq) h = h.replace(rq, '<mark>$1</mark>');
-    if (/^(VISTO|Visto|CONSIDERANDO|Considerando|ORDENANZA\s*$|Ordenanza\s*$)\s*:?/.test(p) && p.length < 40) return `<h4>${h}</h4>`;
+    if ((/^(VISTO|Visto|CONSIDERANDO|Considerando|ORDENANZA\s*$|Ordenanza\s*$)\s*:?/.test(p) || /^O\s+R\s+D\s+E\s+N\s+A\s+N\s+Z\s+A\s*$/.test(p.trim())) && p.length < 40) return `<h4>${h}</h4>`;
     const am = p.match(/^(ART[IÍ]CULO|Art[ií]culo|Art\.)\s*(\d+)/);
     if (am) {
       h = h.replace(/^((?:ART[IÍ]CULO|Art[ií]culo|Art\.)\s*\d+\s*[º°o]?\s*[:.\-–]*)/, '<b class="an">$1</b>');
@@ -1960,9 +1995,9 @@ function renderAcerca() {
   const cnt = s => BIENES.filter(b => geomOf(b).st === s).length;
   $('#acerca').innerHTML = `
   <p class="kicker">Método y hallazgos</p><h1>Cómo se construyó este registro</h1>
-  <p>El inventario reproduce el <b>Registro Oficial del Patrimonio Cultural de San Andrés de Giles</b> (Ord. 2182/19, art. 8º), reconstruido a partir del texto de cada ordenanza declaratoria del H.C.D.: un asiento por bien e inciso. Los 12 asientos cuyo respaldo es un dictamen, un decreto o una norma de otra jurisdicción se muestran aparte, como «sin ordenanza».</p>
+  <p>El inventario reproduce el <b>Registro Oficial del Patrimonio Cultural de San Andrés de Giles</b> (Ord. 2182/19, art. 8º), reconstruido a partir del texto de cada ordenanza declaratoria del H.C.D.: un asiento por bien e inciso. Los ${BIENES.filter(b => b.sin).length} asientos que todavía no tienen ordenanza (registro preventivo por dictamen o acuerdo de la Comisión) se muestran aparte, como «sin ordenanza». Los ${Object.keys(DATA.unif || {}).length} renglones de la planilla 2024 que repetían bienes ya declarados (escuelas Nº 1, 8 y 12, Malvinas, Plaza San Martín, Posta de Figueroa, entorno del Colegio y Plaza Saraví, equipamientos urbanos y mural de Ferraris) se unificaron con su asiento: cada ficha lo consigna en «Planilla 2024».</p>
   <h2>Georreferenciación y Localización</h2>
-  <p>La totalidad de los bienes declarados de localización puntual (114 de 115 asientos) se encuentran georreferenciados sobre la imagen satelital y el parcelario oficial. El asiento restante (Arbolado público y espacios verdes) tiene alcance general sobre todo el territorio del Partido.</p>
+  <p>La totalidad de los bienes declarados de localización puntual (${BIENES.length - 1} de ${BIENES.length} asientos) se encuentran georreferenciados sobre la imagen satelital y el parcelario oficial. El asiento restante (Arbolado público y espacios verdes) tiene alcance general sobre todo el territorio del Partido.</p>
   <table><tr><th>Estado</th><th>Criterio</th><th>Bienes</th></tr>
   <tr><td>${LST.kml}</td><td>Polígonos y puntos del KML «Lugares históricos declarados», vinculados a cada asiento por denominación y catastro.</td><td>${cnt('kml')}</td></tr>
   <tr><td>${LST.comision}</td><td>Puntos y parcelas verificados e incorporados al Registro Oficial por la Comisión de Patrimonio Cultural.</td><td>${cnt('comision')}</td></tr>

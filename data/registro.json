@@ -13,7 +13,7 @@
     "1"
    ],
    "catTxt": "1 - Histórico-Simbólico",
-   "fig": "Monumento Histórico a nivel Municipal",
+   "fig": "Monumento Histórico Municipal, Provincial y Nacional",
    "norma": "Ordenanza 49/88",
    "art": "Art. 1",
    "anio": "1988",
@@ -114,7 +114,39 @@
    "pt": [
     -59.406009,
     -34.328706
-   ]
+   ],
+   "planilla": [
+    {
+     "id": "S72",
+     "n": "Posta de Figueroa / Hacienda de Figueroa (PEN)",
+     "cat": "Circ VII; Pc. / Partida 709b",
+     "obs": "Monumento Histórico Nacional. Placa oficial colocada."
+    }
+   ],
+   "normas": [
+    {
+     "lvl": "Municipal",
+     "n": "Ordenanza 49/88",
+     "f": "7 de junio de 1988",
+     "d": "Monumento Histórico a nivel Municipal. Promulgada por Decreto 182 del 9/6/1988.",
+     "u": "#/normativa/49-88"
+    },
+    {
+     "lvl": "Provincial",
+     "n": "Ley 10.965",
+     "f": "1990",
+     "d": "Monumento Histórico Provincial de Buenos Aires.",
+     "u": "posta-figueroa/#normativa"
+    },
+    {
+     "lvl": "Nacional",
+     "n": "Decreto PEN 616/2021",
+     "f": "10 de septiembre de 2021 (B.O. 13/9/2021)",
+     "d": "Monumento Histórico Nacional: casco de la Estancia «La Merced» (Circ. VII, Pol. V, Parc. 709).",
+     "u": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2021-354041/texto"
+    }
+   ],
+   "normaTxt": "Ord. 49/88 · Ley 10.965 · Dec. PEN 616/21"
   },
   {
    "id": "2",
@@ -1228,9 +1260,9 @@
    "n": "Escuela Común Nº 1",
    "loc": "San Andrés de Giles",
    "locRaw": "San Andrés de Giles",
-   "ubi": "Frente a Estación Ferroviaria",
-   "cat": "Circ IX; Secc B; Mz 12; Pc. / Partida 41",
-   "catSrc": "Planilla 2024 (a verificar registralmente)",
+   "ubi": "Rivadavia y Belgrano",
+   "cat": "Circ I; Secc A; Mz 69; Pc. / Partida 1",
+   "catSrc": "Base 2021 de la Comisión y planilla 2024, asiento 40 (a verificar registralmente)",
    "tipo": "Inmueble",
    "cats": [
     "1"
@@ -1246,8 +1278,8 @@
    "reg": "Anterior a la Ord. 2182/19 — incorporado de pleno derecho al Registro Definitivo por su art. 8, último párrafo",
    "fund": "Terreno adquirido en 1864 por el Juez de Paz Estaquio Sosa para una escuela de primeras letras; edificio actual inaugurado en 1910 junto con bustos de Sarmiento y Rivadavia costeados por suscripción popular.",
    "alta": false,
-   "corr": "",
-   "obs": "Vivienda Saturnina González de Minutti. · Nomenclatura a verificar en catastro: la base 2021 de la Comisión consigna «Circ I; Secc A; Mz 69; Pc 1».",
+   "corr": "La planilla 2024 le asignaba la nomenclatura IX-B-12-41 y la ubicación «frente a la estación», que corresponden a la Escuela Nº 5 de Cucullú (asiento 41).",
+   "obs": "",
    "res": "El terreno fue adquirido el 12 de noviembre de 1864 por el Juez de Paz Eustaquio Sosa para una escuela de primeras letras; el edificio actual se inauguró el 25 de mayo de 1910 junto con bustos de bronce de Sarmiento y Rivadavia costeados por suscripción popular. La planilla 2024 le asignaba un catastro rural (Circ. IX) y una observación ajena, repetidos en otros asientos: el KML de lugares declarados la ubica en Rivadavia y Belgrano (Mz. 69), que se adopta.",
    "datos": [
     "Lugar Significativo — Ord. 119/88, art. 2 inc. b",
@@ -1309,6 +1341,14 @@
    "pt": [
     -59.446959,
     -34.443207
+   ],
+   "planilla": [
+    {
+     "id": "S40",
+     "n": "Escuela Primaria Nº 1",
+     "cat": "Circ I; Secc A; Mz 69; Pc. / Partida 1",
+     "obs": "Primera escuela del partido."
+    }
    ]
   },
   {
@@ -1533,7 +1573,24 @@
    "pt": [
     -59.461335,
     -34.479722
-   ]
+   ],
+   "normas": [
+    {
+     "lvl": "Municipal",
+     "n": "Ordenanza 119/88",
+     "f": "1988",
+     "d": "Lugar Significativo (art. 2º inc. e).",
+     "u": "#/normativa/119-88"
+    },
+    {
+     "lvl": "Nacional",
+     "n": "Decreto 633/2017",
+     "f": "2017",
+     "d": "Sepulcro Histórico Nacional.",
+     "u": ""
+    }
+   ],
+   "normaTxt": "Ord. 119/88 · Dec. 633/17"
   },
   {
    "id": "20",
@@ -2092,9 +2149,9 @@
    "n": "Escuela Nº 8 (antiguo edificio) de Solís",
    "loc": "Solís",
    "locRaw": "Solís",
-   "ubi": "Frente a Estación Ferroviaria",
-   "cat": "Circ IX; Secc B; Mz 12; Pc. / Partida 41",
-   "catSrc": "Planilla 2024 (a verificar registralmente)",
+   "ubi": "Localidad de Solís",
+   "cat": "Circ VII; Secc A; Mz 4; Pc. / Partida 7",
+   "catSrc": "Base 2021 de la Comisión y planilla 2024, asiento 50 (a verificar registralmente)",
    "tipo": "Inmueble",
    "cats": [
     "1"
@@ -2110,8 +2167,8 @@
    "reg": "Anterior a la Ord. 2182/19 — incorporado de pleno derecho al Registro Definitivo por su art. 8, último párrafo",
    "fund": "Edificio primitivo inaugurado en 1906 en terreno y con ladrillos donados por el general Julio A. Roca, dos veces presidente constitucional argentino.",
    "alta": false,
-   "corr": "",
-   "obs": "Vivienda Saturnina González de Minutti. · Nomenclatura a verificar en catastro: la base 2021 de la Comisión consigna «Circ VII; Secc A; Mz 4; Pc 7».",
+   "corr": "La planilla 2024 le asignaba la nomenclatura IX-B-12-41 y la ubicación «frente a la estación», que corresponden a la Escuela Nº 5 de Cucullú (asiento 41).",
+   "obs": "",
    "res": "Primitivo edificio escolar inaugurado el 1º de mayo de 1906 en terreno donado por el Gral. Julio A. Roca, quien aportó también los ladrillos para iniciar la obra. La planilla 2024 le atribuía un catastro y una observación que corresponden a la Escuela Nº 5 de Cucullú; se adopta la parcela del KML (Circ. VII, Secc. A, Mz. 4, Pc. 7).",
    "datos": [
     "Lugar Significativo — Ord. 119/88, art. 2 inc. l",
@@ -2161,6 +2218,14 @@
    "pt": [
     -59.32195,
     -34.296346
+   ],
+   "planilla": [
+    {
+     "id": "S50",
+     "n": "Antiguo Edificio Escuela Nº 8",
+     "cat": "Circ VII; Secc A; Mz 4; Pc. / Partida 7",
+     "obs": "Edificio escolar histórico de Solís."
+    }
    ]
   },
   {
@@ -2464,6 +2529,14 @@
    "pt": [
     -59.448502,
     -34.447446
+   ],
+   "planilla": [
+    {
+     "id": "S56",
+     "n": "Monumento a los Caídos en Malvinas (Plaza Saraví)",
+     "cat": "Circ I; Secc B; Mz 131",
+     "obs": "Monumento conmemorativo en Plaza Saraví."
+    }
    ]
   },
   {
@@ -2652,6 +2725,14 @@
    "pt": [
     -59.447525,
     -34.442365
+   ],
+   "planilla": [
+    {
+     "id": "S57",
+     "n": "Fuente de la Plaza San Martín",
+     "cat": "Circ I; Secc A; Mz 55",
+     "obs": "Fuente histórica ornamental."
+    }
    ]
   },
   {
@@ -3493,6 +3574,14 @@
    "pt": [
     -59.440987,
     -34.440511
+   ],
+   "planilla": [
+    {
+     "id": "S18",
+     "n": "Primitiva Escuela Nº 12 (de la Portada)",
+     "cat": "Circ I; Secc A; Mz 14; Pc. / Partida 5b",
+     "obs": "Antigua sede de la Escuela 12."
+    }
    ]
   },
   {
@@ -4657,7 +4746,7 @@
    "norma": "Ordenanza 1303/08",
    "art": "Art. 1º",
    "anio": "2008",
-   "estado": "Definitivo",
+   "estado": "Registro Definitivo",
    "exp": "",
    "dict": "",
    "reg": "Anterior a la Ord. 2182/19 — incorporado de pleno derecho al Registro Definitivo por su art. 8, último párrafo",
@@ -4885,7 +4974,7 @@
    "norma": "Ordenanza 1753/14",
    "art": "Art. 1º",
    "anio": "2014",
-   "estado": "Definitivo",
+   "estado": "Registro Definitivo",
    "exp": "",
    "dict": "",
    "reg": "Anterior a la Ord. 2182/19 — incorporado de pleno derecho al Registro Definitivo por su art. 8, último párrafo",
@@ -5045,7 +5134,7 @@
    "norma": "Ordenanza 1851/15",
    "art": "Art. 1º inc. a)",
    "anio": "2015",
-   "estado": "Definitivo",
+   "estado": "Registro Definitivo",
    "exp": "",
    "dict": "",
    "reg": "Anterior a la Ord. 2182/19 — incorporado de pleno derecho al Registro Definitivo por su art. 8, último párrafo",
@@ -5083,7 +5172,7 @@
    "norma": "Ordenanza 1851/15",
    "art": "Art. 1º inc. b)",
    "anio": "2015",
-   "estado": "Definitivo",
+   "estado": "Registro Definitivo",
    "exp": "",
    "dict": "",
    "reg": "Anterior a la Ord. 2182/19 — incorporado de pleno derecho al Registro Definitivo por su art. 8, último párrafo",
@@ -5121,7 +5210,7 @@
    "norma": "Ordenanza 1851/15",
    "art": "Art. 1º inc. c)",
    "anio": "2015",
-   "estado": "Definitivo",
+   "estado": "Registro Definitivo",
    "exp": "",
    "dict": "",
    "reg": "Anterior a la Ord. 2182/19 — incorporado de pleno derecho al Registro Definitivo por su art. 8, último párrafo",
@@ -5164,7 +5253,7 @@
    "norma": "Ordenanza 2003/17",
    "art": "Art. 1º y 3º",
    "anio": "2017",
-   "estado": "Definitivo",
+   "estado": "Registro Definitivo",
    "exp": "",
    "dict": "",
    "reg": "Anterior a la Ord. 2182/19 — incorporado de pleno derecho al Registro Definitivo por su art. 8, último párrafo",
@@ -5306,7 +5395,7 @@
    "norma": "Ordenanza 2079/18",
    "art": "Art. 1º y 2º",
    "anio": "2018",
-   "estado": "Definitivo",
+   "estado": "Registro Definitivo",
    "exp": "",
    "dict": "",
    "reg": "Anterior a la Ord. 2182/19 — incorporado de pleno derecho al Registro Definitivo por su art. 8, último párrafo",
@@ -5356,7 +5445,7 @@
    "norma": "Ordenanza 2109/18",
    "art": "Art. 1º y 2º",
    "anio": "2018",
-   "estado": "Definitivo",
+   "estado": "Registro Definitivo",
    "exp": "",
    "dict": "",
    "reg": "Anterior a la Ord. 2182/19 — incorporado de pleno derecho al Registro Definitivo por su art. 8, último párrafo",
@@ -5406,7 +5495,7 @@
    "norma": "Ordenanza 2154/18",
    "art": "Art. 1º y 2º",
    "anio": "2018",
-   "estado": "Definitivo",
+   "estado": "Registro Definitivo",
    "exp": "",
    "dict": "",
    "reg": "Anterior a la Ord. 2182/19 — incorporado de pleno derecho al Registro Definitivo por su art. 8, último párrafo",
@@ -5456,7 +5545,7 @@
    "norma": "Ordenanza 2158/18",
    "art": "Art. 1º y 2º",
    "anio": "2018",
-   "estado": "Definitivo",
+   "estado": "Registro Definitivo",
    "exp": "",
    "dict": "",
    "reg": "Anterior a la Ord. 2182/19 — incorporado de pleno derecho al Registro Definitivo por su art. 8, último párrafo",
@@ -5503,7 +5592,7 @@
    "norma": "Ordenanza 2345/21",
    "art": "Artículo 1º",
    "anio": "2021",
-   "estado": "Definitivo",
+   "estado": "Registro Definitivo",
    "exp": "4101-6673-0-2019",
    "dict": "Dictamen N°1 / 16.09.2020",
    "reg": "Régimen Ord. 2182/19 (categorías art. 4, ampliadas por Ord. 2446/21)",
@@ -5541,7 +5630,7 @@
    "norma": "Ordenanza 2346/21",
    "art": "Artículo 1º",
    "anio": "2021",
-   "estado": "Definitivo",
+   "estado": "Registro Definitivo",
    "exp": "4101-6672-0-2019",
    "dict": "Dictamen N°4 / 16.09.2020",
    "reg": "Régimen Ord. 2182/19 (categorías art. 4, ampliadas por Ord. 2446/21)",
@@ -5640,7 +5729,7 @@
    "norma": "Ordenanza 2365/21",
    "art": "Artículo 1°",
    "anio": "2021",
-   "estado": "Definitivo",
+   "estado": "Registro Definitivo",
    "exp": "4101-9171-0-2020",
    "dict": "Acta Nº 11",
    "reg": "Régimen Ord. 2182/19 (categorías art. 4, ampliadas por Ord. 2446/21)",
@@ -5738,7 +5827,7 @@
    "norma": "Ordenanza 2366/21",
    "art": "Artículo 1°",
    "anio": "2021",
-   "estado": "Definitivo",
+   "estado": "Registro Definitivo",
    "exp": "4101-9302-0-2020",
    "dict": "Dictamen N°2 / 07.05.2021",
    "reg": "Régimen Ord. 2182/19 (categorías art. 4, ampliadas por Ord. 2446/21)",
@@ -5871,7 +5960,7 @@
    "norma": "Ordenanza 2367/21",
    "art": "Artículo 1°",
    "anio": "2021",
-   "estado": "Definitivo",
+   "estado": "Registro Definitivo",
    "exp": "4101-10530-0-2021",
    "dict": "Dictamen 03",
    "reg": "Régimen Ord. 2182/19 (categorías art. 4, ampliadas por Ord. 2446/21)",
@@ -5960,7 +6049,7 @@
    "norma": "Ordenanza 2368/21",
    "art": "Artículo 1°",
    "anio": "2021",
-   "estado": "Definitivo",
+   "estado": "Registro Definitivo",
    "exp": "4101-9172-0-2020",
    "dict": "Acta de la reunión Nº 11 del 28 de octubre de 2020",
    "reg": "Régimen Ord. 2182/19 (categorías art. 4, ampliadas por Ord. 2446/21)",
@@ -6043,7 +6132,7 @@
    "norma": "Ordenanza 2369/21",
    "art": "Artículo 1°",
    "anio": "2021",
-   "estado": "Definitivo",
+   "estado": "Registro Definitivo",
    "exp": "4101-9170-0-2020",
    "dict": "Dictamen N°1 /18.02.2021",
    "reg": "Régimen Ord. 2182/19 (categorías art. 4, ampliadas por Ord. 2446/21)",
@@ -6130,7 +6219,7 @@
    "norma": "Ordenanza 2404/21",
    "art": "Artículo 1º y 3º",
    "anio": "2021",
-   "estado": "Definitivo",
+   "estado": "Registro Definitivo",
    "exp": "4101-10356-0-2021",
    "dict": "Acta de la reunión Nº 09 del 16 de septiembre de 2020",
    "reg": "Régimen Ord. 2182/19 (categorías art. 4, ampliadas por Ord. 2446/21)",
@@ -6207,7 +6296,7 @@
    "norma": "Ordenanza 2404/21",
    "art": "Artículo 4º",
    "anio": "2021",
-   "estado": "Definitivo",
+   "estado": "Registro Definitivo",
    "exp": "4101-10356-0-2021",
    "dict": "Acta de la reunión Nº 09 del 16 de septiembre de 2020",
    "reg": "Régimen Ord. 2182/19 (categorías art. 4, ampliadas por Ord. 2446/21)",
@@ -6284,7 +6373,7 @@
    "norma": "Ordenanza 2405/21",
    "art": "Artículo 1º inc. a)",
    "anio": "2021",
-   "estado": "Definitivo",
+   "estado": "Registro Definitivo",
    "exp": "4101-10229-0-2021",
    "dict": "Dictamen N°1 / 07.05.2021",
    "reg": "Régimen Ord. 2182/19 (categorías art. 4, ampliadas por Ord. 2446/21)",
@@ -6324,6 +6413,14 @@
    "pt": [
     -59.447465,
     -34.443078
+   ],
+   "planilla": [
+    {
+     "id": "S81",
+     "n": "Equipamientos Urbanos y Rurales Tradicionales",
+     "cat": "",
+     "obs": "Declarados por Ord. 2405/21 (79/21 en la numeración anual) y Dec. 2276/21. Incluye sujetadores metálicos de caballos en aceras, luminarias, parlantes Tito Valli, buzones y surtidores."
+    }
    ]
   },
   {
@@ -6343,7 +6440,7 @@
    "norma": "Ordenanza 2405/21",
    "art": "Artículo 1º inc. b)",
    "anio": "2021",
-   "estado": "Definitivo",
+   "estado": "Registro Definitivo",
    "exp": "4101-10229-0-2021",
    "dict": "Dictamen N°1 / 07.05.2021",
    "reg": "Régimen Ord. 2182/19 (categorías art. 4, ampliadas por Ord. 2446/21)",
@@ -6361,7 +6458,15 @@
    "lst": "pendiente",
    "pc": null,
    "fotos": [],
-   "sin": false
+   "sin": false,
+   "planilla": [
+    {
+     "id": "S81",
+     "n": "Equipamientos Urbanos y Rurales Tradicionales",
+     "cat": "",
+     "obs": "Declarados por Ord. 2405/21 (79/21 en la numeración anual) y Dec. 2276/21. Incluye sujetadores metálicos de caballos en aceras, luminarias, parlantes Tito Valli, buzones y surtidores."
+    }
+   ]
   },
   {
    "id": "89",
@@ -6380,7 +6485,7 @@
    "norma": "Ordenanza 2405/21",
    "art": "Artículo 1º inc. c)",
    "anio": "2021",
-   "estado": "Definitivo",
+   "estado": "Registro Definitivo",
    "exp": "4101-10229-0-2021",
    "dict": "Dictamen N°1 / 07.05.2021",
    "reg": "Régimen Ord. 2182/19 (categorías art. 4, ampliadas por Ord. 2446/21)",
@@ -6398,7 +6503,15 @@
    "lst": "pendiente",
    "pc": null,
    "fotos": [],
-   "sin": false
+   "sin": false,
+   "planilla": [
+    {
+     "id": "S81",
+     "n": "Equipamientos Urbanos y Rurales Tradicionales",
+     "cat": "",
+     "obs": "Declarados por Ord. 2405/21 (79/21 en la numeración anual) y Dec. 2276/21. Incluye sujetadores metálicos de caballos en aceras, luminarias, parlantes Tito Valli, buzones y surtidores."
+    }
+   ]
   },
   {
    "id": "90",
@@ -6417,7 +6530,7 @@
    "norma": "Ordenanza 2405/21",
    "art": "Artículo 1º inc. d)",
    "anio": "2021",
-   "estado": "Definitivo",
+   "estado": "Registro Definitivo",
    "exp": "4101-10229-0-2021",
    "dict": "Dictamen N°1 / 07.05.2021",
    "reg": "Régimen Ord. 2182/19 (categorías art. 4, ampliadas por Ord. 2446/21)",
@@ -6435,7 +6548,15 @@
    "lst": "pendiente",
    "pc": null,
    "fotos": [],
-   "sin": false
+   "sin": false,
+   "planilla": [
+    {
+     "id": "S81",
+     "n": "Equipamientos Urbanos y Rurales Tradicionales",
+     "cat": "",
+     "obs": "Declarados por Ord. 2405/21 (79/21 en la numeración anual) y Dec. 2276/21. Incluye sujetadores metálicos de caballos en aceras, luminarias, parlantes Tito Valli, buzones y surtidores."
+    }
+   ]
   },
   {
    "id": "91",
@@ -6454,7 +6575,7 @@
    "norma": "Ordenanza 2405/21",
    "art": "Artículo 1º inc. e)",
    "anio": "2021",
-   "estado": "Definitivo",
+   "estado": "Registro Definitivo",
    "exp": "4101-10229-0-2021",
    "dict": "Dictamen N°1 / 07.05.2021",
    "reg": "Régimen Ord. 2182/19 (categorías art. 4, ampliadas por Ord. 2446/21)",
@@ -6472,7 +6593,15 @@
    "lst": "pendiente",
    "pc": null,
    "fotos": [],
-   "sin": false
+   "sin": false,
+   "planilla": [
+    {
+     "id": "S81",
+     "n": "Equipamientos Urbanos y Rurales Tradicionales",
+     "cat": "",
+     "obs": "Declarados por Ord. 2405/21 (79/21 en la numeración anual) y Dec. 2276/21. Incluye sujetadores metálicos de caballos en aceras, luminarias, parlantes Tito Valli, buzones y surtidores."
+    }
+   ]
   },
   {
    "id": "92",
@@ -6491,7 +6620,7 @@
    "norma": "Ordenanza 2416/21",
    "art": "Artículo 1º",
    "anio": "2021",
-   "estado": "Definitivo",
+   "estado": "Registro Definitivo",
    "exp": "4101-11293-0-2021",
    "dict": "Dictamen Nº 5 de fecha 28 de agosto de 2021 - Acta Nº 19",
    "reg": "Régimen Ord. 2182/19 (categorías art. 4, ampliadas por Ord. 2446/21)",
@@ -6547,7 +6676,7 @@
    "norma": "Ordenanza 2423/21",
    "art": "Artículo 1º",
    "anio": "2021",
-   "estado": "Definitivo",
+   "estado": "Registro Definitivo",
    "exp": "4101-11.092-0-2021",
    "dict": "Acta Nº 19/2021, Dictamen Nº 23",
    "reg": "Régimen Ord. 2182/19 (categorías art. 4, ampliadas por Ord. 2446/21)",
@@ -6639,7 +6768,7 @@
    "norma": "Ordenanza 2443/21",
    "art": "Artículo 3º",
    "anio": "2021",
-   "estado": "Definitivo",
+   "estado": "Registro Definitivo",
    "exp": "4101-11853-0-2021",
    "dict": "Acta 20 (15",
    "reg": "Régimen Ord. 2182/19 (categorías art. 4, ampliadas por Ord. 2446/21)",
@@ -6689,7 +6818,7 @@
    "norma": "Ordenanza 2460/22",
    "art": "Artículo 1º",
    "anio": "2022",
-   "estado": "Definitivo",
+   "estado": "Registro Definitivo",
    "exp": "4101-11427-0-2021",
    "dict": "Acta Nº 20, Dictamen Nº 3 (15/10/2021)",
    "reg": "Régimen Ord. 2182/19 (categorías art. 4, ampliadas por Ord. 2446/21)",
@@ -6758,7 +6887,7 @@
    "norma": "Ordenanza 2461/22",
    "art": "Artículo 1º",
    "anio": "2022",
-   "estado": "Definitivo",
+   "estado": "Registro Definitivo",
    "exp": "4101-11294-0-2021",
    "dict": "Informe-Dictamen 2 de fecha 15 de octubre de 2021, Acta Nº 20/2021",
    "reg": "Régimen Ord. 2182/19 (categorías art. 4, ampliadas por Ord. 2446/21)",
@@ -6849,7 +6978,7 @@
    "norma": "Ordenanza 2492/22",
    "art": "Artículo 1º",
    "anio": "2022",
-   "estado": "Definitivo",
+   "estado": "Registro Definitivo",
    "exp": "4101-13629-0-2022",
    "dict": "Acta Nº 21",
    "reg": "Régimen Ord. 2182/19 (categorías art. 4, ampliadas por Ord. 2446/21)",
@@ -6918,7 +7047,7 @@
    "norma": "Ordenanza 2497/22",
    "art": "Artículo 3º",
    "anio": "2022",
-   "estado": "Definitivo",
+   "estado": "Registro Definitivo",
    "exp": "4101-12451-0-2021",
    "dict": "",
    "reg": "Régimen Ord. 2182/19 (categorías art. 4, ampliadas por Ord. 2446/21)",
@@ -6949,6 +7078,14 @@
    "pt": [
     -59.446119,
     -34.443867
+   ],
+   "planilla": [
+    {
+     "id": "S85",
+     "n": "Mural Donación Familia Cesario (Obra \"Pampa Bonaerense\" de Ítalo Ferraris)",
+     "cat": "",
+     "obs": "Mural de 4 x 1,50 m pintado por el maestro Ítalo Ferraris (\"Pampa bonaerense\"). Donado formalmente e incorporado al acervo patrimonial definitivo comunal."
+    }
    ]
   },
   {
@@ -6968,7 +7105,7 @@
    "norma": "Ordenanza 2526/22",
    "art": "Artículo 1º",
    "anio": "2022",
-   "estado": "Definitivo",
+   "estado": "Registro Definitivo",
    "exp": "4101-14567-0-2022",
    "dict": "Acta Nº 22/2022, Dictamen Nº 3/22 (12/08/2022)",
    "reg": "Régimen Ord. 2182/19 (categorías art. 4, ampliadas por Ord. 2446/21)",
@@ -7079,6 +7216,14 @@
    "pt": [
     -59.448232,
     -34.447612
+   ],
+   "planilla": [
+    {
+     "id": "S74",
+     "n": "Entorno Urbano Colegio Nacional y Plaza Saraví",
+     "cat": "Circ I; Secc B; Mz 130/131",
+     "obs": "Protege el conjunto espacial, plaza y arboleda."
+    }
    ]
   },
   {
@@ -7098,7 +7243,7 @@
    "norma": "Ordenanza 2532/22",
    "art": "Artículo 3º",
    "anio": "2022",
-   "estado": "Definitivo",
+   "estado": "Registro Definitivo",
    "exp": "4101-14545-0-2022",
    "dict": "Acta Nº 22 (12/08/2022)",
    "reg": "Régimen Ord. 2182/19 (categorías art. 4, ampliadas por Ord. 2446/21)",
@@ -7148,7 +7293,7 @@
    "norma": "Ordenanza 2697/24",
    "art": "Artículo 3º",
    "anio": "2024",
-   "estado": "Definitivo",
+   "estado": "Registro Definitivo",
    "exp": "4101-16.883-0-2024",
    "dict": "Acta Nº 25, dictamen unánime (ocho votos), reunión del 15 de marzo de 2024",
    "reg": "Régimen Ord. 2182/19 (categorías art. 4, ampliadas por Ord. 2446/21)",
@@ -7199,7 +7344,7 @@
    "norma": "Ordenanza 2698/24",
    "art": "Artículo 1º",
    "anio": "2024",
-   "estado": "Preventivo",
+   "estado": "Registro Preventivo",
    "exp": "4101-19.579-0-2024",
    "dict": "Acta Nº 25/2024, Dictamen Nº 04",
    "reg": "Régimen Ord. 2182/19 (categorías art. 4, ampliadas por Ord. 2446/21)",
@@ -7246,7 +7391,7 @@
    "norma": "Ordenanza 2699/24",
    "art": "Artículo 1º",
    "anio": "2024",
-   "estado": "Definitivo",
+   "estado": "Registro Definitivo",
    "exp": "4101-19.577-0-2024",
    "dict": "Dictamen N°6 / 15.03.2024",
    "reg": "Régimen Ord. 2182/19 (categorías art. 4, ampliadas por Ord. 2446/21)",
@@ -7270,533 +7415,6 @@
    "pc": null,
    "fotos": [],
    "sin": false
-  },
-  {
-   "id": "S18",
-   "n": "Primitiva Escuela Nº 12 (de la Portada)",
-   "loc": "San Andrés de Giles",
-   "locRaw": "San Andrés de Giles",
-   "ubi": "Av. Lucas Scully y Lavalle",
-   "cat": "Circ I; Secc A; Mz 14; Pc. / Partida 5b",
-   "catSrc": "Planilla 2024 (a verificar registralmente)",
-   "tipo": "",
-   "cats": [],
-   "catTxt": "",
-   "fig": "",
-   "norma": "Ord. 883/03",
-   "art": "",
-   "anio": "2003",
-   "estado": "Registro Definitivo",
-   "exp": "Ord. 883/03",
-   "dict": "",
-   "reg": "Instrumento no identificado en el corpus normativo. Debe cotejarse antes de asentarlo.",
-   "fund": "",
-   "alta": false,
-   "corr": "",
-   "obs": "Antigua sede de la Escuela 12.",
-   "res": "Duplica el asiento 46 (Ord. 883/03, art. 1 inc. b), que sí tiene respaldo de ordenanza. Se recomienda unificarlos.",
-   "datos": [
-    "Duplicado de 46"
-   ],
-   "fuentes": [],
-   "g": [
-    {
-     "type": "Polygon",
-     "coordinates": [
-      [
-       [
-        -59.4410576,
-        -34.4403932
-       ],
-       [
-        -59.4410924,
-        -34.4404883
-       ],
-       [
-        -59.4410281,
-        -34.440537
-       ],
-       [
-        -59.4410495,
-        -34.4405901
-       ],
-       [
-        -59.4409422,
-        -34.4406188
-       ],
-       [
-        -59.4409074,
-        -34.4405303
-       ],
-       [
-        -59.4409154,
-        -34.4404927
-       ],
-       [
-        -59.4410576,
-        -34.4403932
-       ]
-      ]
-     ]
-    }
-   ],
-   "lsrc": "KML Lugares históricos declarados",
-   "lst": "kml",
-   "pc": null,
-   "fotos": [],
-   "sin": true,
-   "pt": [
-    -59.440987,
-    -34.440511
-   ]
-  },
-  {
-   "id": "S40",
-   "n": "Escuela Primaria Nº 1",
-   "loc": "San Andrés de Giles",
-   "locRaw": "San Andrés de Giles",
-   "ubi": "Rivadavia y Belgrano",
-   "cat": "Circ I; Secc A; Mz 69; Pc. / Partida 1",
-   "catSrc": "Planilla 2024 (a verificar registralmente)",
-   "tipo": "",
-   "cats": [],
-   "catTxt": "",
-   "fig": "",
-   "norma": "Ord. 119/88",
-   "art": "",
-   "anio": "1988",
-   "estado": "Registro Definitivo",
-   "exp": "Ord. 119/88",
-   "dict": "",
-   "reg": "Instrumento no identificado en el corpus normativo. Debe cotejarse antes de asentarlo.",
-   "fund": "",
-   "alta": false,
-   "corr": "",
-   "obs": "Primera escuela del partido.",
-   "res": "Coincide con el asiento 16 (Escuela Común Nº 1, Ord. 119/88). El catastro de este asiento (I-A-69-1) es el que usa el KML y el visor adopta para ambos.",
-   "datos": [
-    "Duplicado de 16"
-   ],
-   "fuentes": [],
-   "g": [
-    {
-     "type": "Polygon",
-     "coordinates": [
-      [
-       [
-        -59.447245,
-        -34.4433214
-       ],
-       [
-        -59.4469216,
-        -34.4434215
-       ],
-       [
-        -59.4469682,
-        -34.4435438
-       ],
-       [
-        -59.4468578,
-        -34.4435759
-       ],
-       [
-        -59.4466717,
-        -34.4430933
-       ],
-       [
-        -59.447055,
-        -34.4429746
-       ],
-       [
-        -59.4471259,
-        -34.4430031
-       ],
-       [
-        -59.447245,
-        -34.4433214
-       ]
-      ]
-     ]
-    }
-   ],
-   "lsrc": "KML Lugares históricos declarados",
-   "lst": "kml",
-   "pc": null,
-   "fotos": [],
-   "sin": true,
-   "pt": [
-    -59.446959,
-    -34.443207
-   ]
-  },
-  {
-   "id": "S50",
-   "n": "Antiguo Edificio Escuela Nº 8",
-   "loc": "Solís",
-   "locRaw": "Solís",
-   "ubi": "Localidad de Solís",
-   "cat": "Circ VII; Secc A; Mz 4; Pc. / Partida 7",
-   "catSrc": "Planilla 2024 (a verificar registralmente)",
-   "tipo": "",
-   "cats": [],
-   "catTxt": "",
-   "fig": "",
-   "norma": "Ord. 119/88",
-   "art": "",
-   "anio": "1988",
-   "estado": "Registro Definitivo",
-   "exp": "Ord. 119/88",
-   "dict": "",
-   "reg": "Instrumento no identificado en el corpus normativo. Debe cotejarse antes de asentarlo.",
-   "fund": "",
-   "alta": false,
-   "corr": "",
-   "obs": "Edificio escolar histórico de Solís.",
-   "res": "Coincide con el asiento 26 (Escuela Nº 8 de Solís, Ord. 119/88). Su catastro (VII-A-4-7) es el que usa el KML.",
-   "datos": [
-    "Duplicado de 26"
-   ],
-   "fuentes": [],
-   "g": [
-    {
-     "type": "Polygon",
-     "coordinates": [
-      [
-       [
-        -59.322165,
-        -34.2968168
-       ],
-       [
-        -59.321625,
-        -34.2967768
-       ],
-       [
-        -59.321734,
-        -34.2958758
-       ],
-       [
-        -59.322275,
-        -34.2959148
-       ],
-       [
-        -59.322165,
-        -34.2968168
-       ]
-      ]
-     ]
-    }
-   ],
-   "lsrc": "KML Lugares históricos declarados",
-   "lst": "kml",
-   "pc": null,
-   "fotos": [],
-   "sin": true,
-   "pt": [
-    -59.32195,
-    -34.296346
-   ]
-  },
-  {
-   "id": "S56",
-   "n": "Monumento a los Caídos en Malvinas (Plaza Saraví)",
-   "loc": "San Andrés de Giles",
-   "locRaw": "San Andrés de Giles",
-   "ubi": "Plaza Saraví",
-   "cat": "Circ I; Secc B; Mz 131",
-   "catSrc": "Planilla 2024 (a verificar registralmente)",
-   "tipo": "",
-   "cats": [],
-   "catTxt": "",
-   "fig": "",
-   "norma": "Ord. 119/88",
-   "art": "",
-   "anio": "1988",
-   "estado": "Registro Definitivo",
-   "exp": "Ord. 119/88",
-   "dict": "",
-   "reg": "Instrumento no identificado en el corpus normativo. Debe cotejarse antes de asentarlo.",
-   "fund": "",
-   "alta": false,
-   "corr": "",
-   "obs": "Monumento conmemorativo en Plaza Saraví.",
-   "res": "Coincide con los asientos 30 y 61 (Ord. 119/88 y 1064/05).",
-   "datos": [
-    "Duplicado de 30/61"
-   ],
-   "fuentes": [],
-   "g": [
-    {
-     "type": "Point",
-     "coordinates": [
-      -59.4485017,
-      -34.4474461
-     ]
-    }
-   ],
-   "lsrc": "KML Lugares históricos declarados",
-   "lst": "kml",
-   "pc": null,
-   "fotos": [],
-   "sin": true,
-   "pt": [
-    -59.448502,
-    -34.447446
-   ]
-  },
-  {
-   "id": "S57",
-   "n": "Fuente de la Plaza San Martín",
-   "loc": "San Andrés de Giles",
-   "locRaw": "San Andrés de Giles",
-   "ubi": "Plaza San Martín",
-   "cat": "Circ I; Secc A; Mz 55",
-   "catSrc": "Planilla 2024 (a verificar registralmente)",
-   "tipo": "",
-   "cats": [],
-   "catTxt": "",
-   "fig": "",
-   "norma": "Ord. 119/88",
-   "art": "",
-   "anio": "1988",
-   "estado": "Registro Definitivo",
-   "exp": "Ord. 119/88",
-   "dict": "",
-   "reg": "Instrumento no identificado en el corpus normativo. Debe cotejarse antes de asentarlo.",
-   "fund": "",
-   "alta": false,
-   "corr": "",
-   "obs": "Fuente histórica ornamental.",
-   "res": "La Ord. 119/88 no declara una «Fuente de la Plaza San Martín» sino el «Frente de la plaza» (art. 3 inc. f). El KML sí ubica una fuente: su inscripción requiere ordenanza.",
-   "datos": [
-    "Sin norma"
-   ],
-   "fuentes": [
-    {
-     "t": "Ord. 119/88 — texto completo (blog del H.C.D.)",
-     "u": "http://hcdsanandresdegiles.blogspot.com/2010/12/11988-lugares-historicos.html"
-    }
-   ],
-   "g": [
-    {
-     "type": "Point",
-     "coordinates": [
-      -59.4477044,
-      -34.4425461
-     ]
-    }
-   ],
-   "lsrc": "KML Lugares históricos declarados",
-   "lst": "kml",
-   "pc": null,
-   "fotos": [],
-   "sin": true,
-   "pt": [
-    -59.447704,
-    -34.442546
-   ]
-  },
-  {
-   "id": "S72",
-   "n": "Posta de Figueroa / Hacienda de Figueroa (PEN)",
-   "loc": "San Andrés de Giles",
-   "locRaw": "San Andrés de Giles",
-   "ubi": "Cuartel VII, Camino Real",
-   "cat": "Circ VII; Pc. / Partida 709b",
-   "catSrc": "Planilla 2024 (a verificar registralmente)",
-   "tipo": "",
-   "cats": [],
-   "catTxt": "",
-   "fig": "",
-   "norma": "Decreto PEN Nº 616/2021",
-   "art": "",
-   "anio": "2021",
-   "estado": "Declaración Nacional (MHN)",
-   "exp": "Expte. CNMLBH / Dec. PEN 616/21",
-   "dict": "",
-   "reg": "Declaración de otra jurisdicción. Vale en su propio ámbito; para integrar el Registro Definitivo del PCSAG requiere ordenanza municipal (art. 8º).",
-   "fund": "",
-   "alta": false,
-   "corr": "",
-   "obs": "Monumento Histórico Nacional. Placa oficial colocada.",
-   "res": "Declaratoria nacional (Dec. PEN 616/21) del bien ya inscripto por Ord. 49/88 (asiento 1).",
-   "datos": [
-    "Duplicado de 1 — jurisdicción nacional"
-   ],
-   "fuentes": [
-    {
-     "t": "Decreto PEN 616/2021 — texto original",
-     "u": "https://www.argentina.gob.ar/normativa/nacional/decreto-616-2021-354041/texto"
-    }
-   ],
-   "g": [
-    {
-     "type": "Polygon",
-     "coordinates": [
-      [
-       [
-        -59.4070343,
-        -34.3296827
-       ],
-       [
-        -59.4052513,
-        -34.3295347
-       ],
-       [
-        -59.4042473,
-        -34.3290837
-       ],
-       [
-        -59.4053833,
-        -34.3278537
-       ],
-       [
-        -59.4075713,
-        -34.3283287
-       ],
-       [
-        -59.4070343,
-        -34.3296827
-       ]
-      ]
-     ]
-    }
-   ],
-   "lsrc": "KML Lugares históricos declarados",
-   "lst": "kml",
-   "pc": null,
-   "fotos": [],
-   "sin": true,
-   "pt": [
-    -59.406009,
-    -34.328706
-   ]
-  },
-  {
-   "id": "S74",
-   "n": "Entorno Urbano Colegio Nacional y Plaza Saraví",
-   "loc": "San Andrés de Giles",
-   "locRaw": "San Andrés de Giles",
-   "ubi": "Rivadavia 1165 y Plaza Saraví",
-   "cat": "Circ I; Secc B; Mz 130/131",
-   "catSrc": "Planilla 2024 (a verificar registralmente)",
-   "tipo": "",
-   "cats": [],
-   "catTxt": "",
-   "fig": "",
-   "norma": "Ordenanza 2526/22",
-   "art": "",
-   "anio": "2022",
-   "estado": "Registro Definitivo",
-   "exp": "Expte. 4101-14567-0-2022 / Dictamen 03/12.08.2022",
-   "dict": "",
-   "reg": "Asiento duplicado de la planilla 2024: el bien está declarado por la Ord. 2526/22 e inscripto en el Registro Definitivo como asiento 99.",
-   "fund": "",
-   "alta": false,
-   "corr": "",
-   "obs": "Protege el conjunto espacial, plaza y arboleda.",
-   "res": "Coincide con el asiento 99 (Ord. 2526/22).",
-   "datos": [
-    "Duplicado de 99"
-   ],
-   "fuentes": [],
-   "g": [
-    {
-     "type": "MultiPolygon",
-     "coordinates": [
-      [
-       [
-        [
-         -59.448774,
-         -34.447825
-        ],
-        [
-         -59.448515,
-         -34.447124
-        ],
-        [
-         -59.447689,
-         -34.447398
-        ],
-        [
-         -59.447953,
-         -34.448096
-        ],
-        [
-         -59.448774,
-         -34.447825
-        ]
-       ]
-      ],
-      [
-       [
-        [
-         -59.449702,
-         -34.44754
-        ],
-        [
-         -59.449712,
-         -34.447516
-        ],
-        [
-         -59.449637,
-         -34.447278
-        ],
-        [
-         -59.449496,
-         -34.44684
-        ],
-        [
-         -59.449463,
-         -34.446827
-        ],
-        [
-         -59.448678,
-         -34.447062
-        ],
-        [
-         -59.448664,
-         -34.447081
-        ],
-        [
-         -59.448898,
-         -34.44778
-        ],
-        [
-         -59.449702,
-         -34.44754
-        ]
-       ],
-       [
-        [
-         -59.449358,
-         -34.447275
-        ],
-        [
-         -59.449187,
-         -34.447319
-        ],
-        [
-         -59.449613,
-         -34.447206
-        ],
-        [
-         -59.449358,
-         -34.447275
-        ]
-       ]
-      ]
-     ]
-    }
-   ],
-   "lsrc": "Parcelario 2024 · manzanas I-B-130 y 131 (texto de la ordenanza)",
-   "lst": "parcela",
-   "pc": "Mz. 130 y 131",
-   "fotos": [],
-   "sin": true,
-   "pt": [
-    -59.448232,
-    -34.447612
-   ]
   },
   {
    "id": "S78",
@@ -8052,76 +7670,6 @@
     -59.446299,
     -34.441364
    ]
-  },
-  {
-   "id": "S81",
-   "n": "Equipamientos Urbanos y Rurales Tradicionales",
-   "loc": "San Andrés de Giles",
-   "locRaw": "San Andrés de Giles y Partido",
-   "ubi": "Diversas aceras y espacios públicos urbanos y rurales",
-   "cat": "",
-   "catSrc": "",
-   "tipo": "",
-   "cats": [],
-   "catTxt": "",
-   "fig": "",
-   "norma": "Ordenanza 2405/21 (Nº 79/21 en la numeración anual; Decreto Nº 2276/21)",
-   "art": "",
-   "anio": "2021",
-   "estado": "Registro Definitivo",
-   "exp": "Expte. 4101-10229-0-2021 / Dictamen 01/07.05.2021 / Dec. 2276/21",
-   "dict": "",
-   "reg": "Asiento duplicado de la planilla 2024: los bienes están declarados por la Ord. 2405/21 e inscriptos en el Registro Definitivo como asientos 87 a 91.",
-   "fund": "",
-   "alta": false,
-   "corr": "La planilla 2024 citaba el Expte. 4101-10356-0-2021, que corresponde a las sedes de la UCR (Ord. 2404/21). El texto de la Ord. 2405/21 cita el Expte. 4101-10229-0-2021.",
-   "obs": "Declarados por Ord. 2405/21 (79/21 en la numeración anual) y Dec. 2276/21. Incluye sujetadores metálicos de caballos en aceras, luminarias, parlantes Tito Valli, buzones y surtidores.",
-   "res": "Corresponde a los asientos 87-91, que el Registro Oficial desagrega por inciso de la Ord. 2405/21.",
-   "datos": [
-    "Duplicado de 87-91"
-   ],
-   "fuentes": [],
-   "g": null,
-   "lsrc": null,
-   "lst": "pendiente",
-   "pc": null,
-   "fotos": [],
-   "sin": true
-  },
-  {
-   "id": "S85",
-   "n": "Mural Donación Familia Cesario (Obra \"Pampa Bonaerense\" de Ítalo Ferraris)",
-   "loc": "San Andrés de Giles",
-   "locRaw": "San Andrés de Giles",
-   "ubi": "Complejo Museográfico y Cultural",
-   "cat": "",
-   "catSrc": "",
-   "tipo": "",
-   "cats": [],
-   "catTxt": "",
-   "fig": "",
-   "norma": "Ordenanza 2497/22",
-   "art": "",
-   "anio": "2022",
-   "estado": "Registro Definitivo",
-   "exp": "Expte. 4101-12451-0-2021 / Acta 21 (29/04/2022)",
-   "dict": "",
-   "reg": "Asiento duplicado de la planilla 2024: la obra está declarada por la Ord. 2497/22 e inscripta en el Registro Definitivo como asiento 98.",
-   "fund": "",
-   "alta": false,
-   "corr": "La planilla 2024 invocaba una resolución del D.E. y el Acta 21; la donación fue aceptada y la obra declarada por la Ord. 2497/22.",
-   "obs": "Mural de 4 x 1,50 m pintado por el maestro Ítalo Ferraris (\"Pampa bonaerense\"). Donado formalmente e incorporado al acervo patrimonial definitivo comunal.",
-   "res": "Corresponde al asiento 98 (Ord. 2497/22).",
-   "datos": [
-    "Duplicado de 98"
-   ],
-   "fuentes": [],
-   "g": null,
-   "lsrc": null,
-   "lst": "pendiente",
-   "pc": null,
-   "fotos": [],
-   "sin": true
   },
   {
    "id": "S86",
@@ -8733,5 +8281,16 @@
    "Fundamento del Rechazo": "La Comisión dictaminó por unanimidad que el inmueble no posee características de valor arquitectónico, histórico ni simbólico suficientes para ser incorporado al Registro de Patrimonio Cultural."
   }
  ],
- "generado": "2026-12-08"
+ "generado": "2026-12-08",
+ "unif": {
+  "S18": "46",
+  "S40": "16",
+  "S50": "26",
+  "S56": "30",
+  "S57": "33",
+  "S72": "1",
+  "S74": "99",
+  "S81": "87",
+  "S85": "98"
+ }
 }

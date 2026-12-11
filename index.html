@@ -30,7 +30,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
-<link rel="stylesheet" href="css/styles.css?v=2.5">
+<link rel="stylesheet" href="css/styles.css?v=2.6">
 <script>
   // Limpieza inmediata de Service Worker y caché antigua
   if ('serviceWorker' in navigator) {
@@ -113,8 +113,10 @@
 
   <!-- MAPA -->
   <section class="view" id="v-mapa">
-    <div class="map-shell">
+    <div class="map-shell" id="mapShell">
       <aside class="side" id="side">
+        <div class="side-bar"><span>Bienes del registro <b id="sideN"></b></span>
+          <button class="fold-btn" id="sideFold" aria-controls="side" aria-expanded="true" title="Plegar la lista">‹ Plegar</button></div>
         <div class="side-head">
           <input type="search" id="mapSearch" placeholder="Buscar bien, ordenanza o nomenclatura (I-A-95-2)…" aria-label="Buscar en el mapa">
           <div class="chips" id="mapFilters"></div>
@@ -124,7 +126,7 @@
       </aside>
       <div class="map-wrap">
         <div id="map" role="region" aria-label="Mapa del patrimonio"></div>
-        <button class="side-toggle" id="sideToggle" aria-label="Mostrar u ocultar lista">☰ Lista</button>
+        <button class="side-toggle" id="sideToggle" aria-controls="side" aria-expanded="false" aria-label="Mostrar la lista de bienes">☰ Lista</button>
         <div class="map-tools" id="mapTools">
           <button class="tool-btn" id="gpsBtn" title="Mi ubicación GPS" aria-label="Mi ubicación GPS">
             <svg viewBox="0 0 24 24"><path d="M12 8c-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4-1.79-4-4-4zm8.94 3A8.994 8.994 0 0 0 13 3.06V1h-2v2.06A8.994 8.994 0 0 0 3.06 11H1v2h2.06A8.994 8.994 0 0 0 11 20.94V23h2v-2.06A8.994 8.994 0 0 0 20.94 13H23v-2h-2.06zM12 19c-3.87 0-7-3.13-7-7s3.13-7 7-7 7 3.13 7 7-3.13 7-7 7z"/></svg>
@@ -140,18 +142,27 @@
         <div class="measure-bar" id="measureBar" hidden></div>
         <div class="gps-bar" id="gpsBar" hidden></div>
         <div class="layers" id="layers">
-          <h3>Capas</h3>
+          <button class="lay-head" id="layHead" aria-controls="layBody" aria-expanded="true" title="Plegar o desplegar el panel">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 1 8l11 6 11-6-11-6zm0 14.2L3.4 11.5 1 12.8l11 6 11-6-2.4-1.3L12 16.2zm0 4L3.4 15.5 1 16.8l11 6 11-6-2.4-1.3L12 20.2z"/></svg>
+            <span>Capas</span><i aria-hidden="true">▾</i></button>
+          <div class="lay-body" id="layBody">
+          <details class="lay-sec" data-k="capas" open><summary>Capas temáticas</summary>
           <label><input type="checkbox" data-l="bienes" checked> Bienes declarados</label>
           <label><input type="checkbox" data-l="parcelario"> Parcelario 2024 <span class="note" id="parcNote"></span></label>
           <label><input type="checkbox" data-l="mensuras"> Mensuras históricas AHGBA</label>
           <label><input type="checkbox" data-l="caminos"> Caminos de las mensuras</label>
           <label><input type="checkbox" data-l="estancias"> Estancias, puestos y postas</label>
           <label class="op">Opacidad mensuras <input type="range" id="mensOp" min="0" max="100" value="55"></label>
-          <h3>Base</h3>
+          </details>
+          <details class="lay-sec" data-k="base" open><summary>Mapa base</summary>
           <label><input type="radio" name="base" value="sat" checked> Satelital + nombres</label>
           <label><input type="radio" name="base" value="satp"> Satelital puro</label>
           <label><input type="radio" name="base" value="osm"> Callejero</label>
+          </details>
+          <details class="lay-sec" data-k="leyenda" open><summary>Leyenda</summary>
           <div class="legend" id="legend"></div>
+          </details>
+          </div>
         </div>
         
       </div>
@@ -164,7 +175,7 @@
       <header class="sec-head">
         <p class="kicker">Catálogo</p>
         <h1>Fichas patrimoniales</h1>
-        <p class="muted">Una ficha por asiento del Registro Oficial (103 bienes con ordenanza) y por cada asiento sin respaldo de ordenanza (12).</p>
+        <p class="muted">Una ficha por asiento del Registro Oficial (<span id="nReg">103</span> bienes con ordenanza) y por cada asiento todavía sin respaldo de ordenanza (<span id="nSin">3</span>).</p>
       </header>
       <div class="filters" id="fFilters">
         <input type="search" id="fSearch" placeholder="Buscar por nombre, ubicación, ordenanza…" aria-label="Buscar fichas">
@@ -413,6 +424,6 @@
 
 
 <script src="vendor/leaflet/leaflet.js"></script>
-<script src="js/app.js?v=2.8"></script>
+<script src="js/app.js?v=2.9"></script>
 </body>
 </html>

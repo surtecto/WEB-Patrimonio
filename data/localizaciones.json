@@ -340,24 +340,8 @@
   {
    "type": "Feature",
    "properties": {
-    "id": "S81",
-    "nombre": "Equipamientos Urbanos y Rurales Tradicionales",
-    "metodo": "Punto marcado en el mapa",
-    "fecha": "2026-09-30"
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     -59.4397688,
-     -34.4413183
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "properties": {
-    "id": "S85",
-    "nombre": "Mural Donación Familia Cesario (Obra \"Pampa Bonaerense\" de Ítalo Ferraris)",
+    "id": "98",
+    "nombre": "Obra pictórica del autor Italo Luis Ferraris",
     "metodo": "Punto marcado en el mapa",
     "fecha": "2026-09-30"
    },
